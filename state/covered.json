@@ -1,400 +1,5 @@
 [
   {
-    "headline": "Bank of England lifts rates to 4%, first rise in three years",
-    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/interest-rates-rise-for-first-time-in-three-years/?utm_source=rss&utm_medium=rss&utm_campaign=interest-rates-rise-for-first-time-in-three-years",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Bank of England rate setter calls for 0.5% hike",
-    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/bank-of-england-rate-setter-calls-for-0-5-hike/?utm_source=rss&utm_medium=rss&utm_campaign=bank-of-england-rate-setter-calls-for-0-5-hike",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Court orders Urban Splash to pay \u00a346.5m fire safety bill",
-    "url": "https://www.propertyweek.com/news/court-orders-urban-splash-to-pay-46-5m-fire-safety-bill",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Savills sees house prices falling 1.5% in 2027",
-    "url": "https://thenegotiator.co.uk/news/savills-issues-gloomy-house-price-forecast-for-next-year/?utm_source=rss&utm_medium=rss&utm_campaign=savills-issues-gloomy-house-price-forecast-for-next-year",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Where a home costs under two years' earnings",
-    "url": "https://propertyindustryeye.com/britains-most-affordable-towns-revealed/",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Foxtons blames the Renters' Rights Act for a lettings slump",
-    "url": "https://www.propertyweek.com/news/foxtons-blames-renters-rights-act-for-lettings-and-revenue-dip",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Vistry's Adam Daniels on closing 12 of 25 offices",
-    "url": "https://thenegotiator.co.uk/news/land-new-homes/major-housebuilder-forced-to-close-half-of-its-offices/?utm_source=rss&utm_medium=rss&utm_campaign=major-housebuilder-forced-to-close-half-of-its-offices",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Vistry starts axing staff in restructuring",
-    "url": "https://www.propertyweek.com/news/vistry-begins-axing-staff-as-part-of-drastic-restructuring-plans",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Derwent London sells \u00a3290m as it chases \u00a3400m",
-    "url": "https://www.propertyweek.com/news/derwent-london-completes-290m-disposals-as-it-targets-400m-capital-recycling",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Urban Splash fire bill, and a Barking Riverside adviser pick",
-    "url": "https://www.propertyweek.com/news/jll-and-cast-appointed-to-advise-on-east-londons-largest-regeneration-scheme",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Conveyancing fees fall again as competition squeezes firm margins, with subdued activity adding pressure.",
-    "url": "https://propertyindustryeye.com/conveyancing-fees-fall-again-as-competition-squeezes-firms-margins/",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Estate agents are mostly using AI for admin and information-processing, according to new research.",
-    "url": "https://propertyindustryeye.com/estate-agents-slow-to-embrace-ai/",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Unite is reshuffling its executive committee as it moves to a smaller, more focused business, with its COO and communications director leaving.",
-    "url": "https://www.propertyweek.com/news/unite-unveils-changes-to-executive-committee-amid-disposals-plans",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Fine & Country Foundation has awarded \u00a347,410 to 27 charities tackling homelessness and poverty.",
-    "url": "https://propertyindustryeye.com/fine-country-foundation-awards-47000-to-charities/",
-    "date": "2026-11-06"
-  },
-  {
-    "headline": "Rightmove trims its revenue forecast as buyer demand and sales slip",
-    "url": "https://propertyindustryeye.com/eye-newsflash-rightmove-cuts-revenue-forecast-as-buyer-demand-and-sales-fall/",
-    "date": "2026-11-07"
-  },
-  {
-    "headline": "UK house prices fall at steepest rate in more than three years",
-    "url": "https://www.theguardian.com/business/2026/nov/06/uk-house-prices-fall-at-steepest-rate-in-more-than-three-years",
-    "date": "2026-11-07"
-  },
-  {
-    "headline": "MJ Gleeson sees a weaker first half of 2027",
-    "url": "https://www.propertyweek.com/news/mj-gleesons-sales-improve-but-expects-weaker-first-half-of-2027",
-    "date": "2026-11-07"
-  },
-  {
-    "headline": "Manchester signs up to unlock up to \u00a3500m with National Housing Bank",
-    "url": "https://www.propertyweek.com/news/manchester-signs-agreement-with-nhb-to-unlock-up-to-500m",
-    "date": "2026-11-07"
-  },
-  {
-    "headline": "Savills is marketing a fully let St James's Street office for \u00a361m on behalf of an unnamed overseas investor. Commercial, but big-ticket.",
-    "url": "https://www.propertyweek.com/news/savills-markets-super-prime-st-jamess-street-office-for-61m",
-    "date": "2026-11-07"
-  },
-  {
-    "headline": "Cluttons has hired Nigel Matthews to head up its structural engineering team. Chartered engineers are not a headline, but the hire is a headline for Cluttons.",
-    "url": "https://www.propertyweek.com/news/cluttons-has-appoints-matthews-as-partner-to-strengthen-energy-capabilities",
-    "date": "2026-11-07"
-  },
-  {
-    "headline": "Cushman & Wakefield has hired Lynn from Knight Frank to lead UK hotel capital markets. Musical chairs, but the hotel trade is always moving.",
-    "url": "https://www.propertyweek.com/news/lynn-ste",
-    "date": "2026-11-07"
-  },
-  {
-    "headline": "The BBC's rates piece is about what rising interest rates do to mortgages, cards and loans. Useful for the clients you'll be talking to on Monday.",
-    "url": "https://www.bbc.co.uk/news/articles/c617kjqjvk12o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-07"
-  },
-  {
-    "headline": "Your First Home won't supercharge building, says Bellway",
-    "url": "https://thenegotiator.co.uk/news/land-new-homes/first-time-buyers-scheme-only-modest-boost-warns-building-boss/?utm_source=rss&utm_medium=rss&utm_campaign=first-time-buyers-scheme-only-modest-boost-warns-building-boss",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "Landlords keep \u00a339.75 of every \u00a3100 in rent",
-    "url": "https://thenegotiator.co.uk/news/still-worth-it-landlords-keep-only-39-75-of-every-100-rent/?utm_source=rss&utm_medium=rss&utm_campaign=still-worth-it-landlords-keep-only-39-75-of-every-100-rent",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "Rightmove's dominance faces a tougher test",
-    "url": "https://propertyindustryeye.com/rightmoves-dominance-faces-growing-test-as-housing-market-weakens-analysts-warn/",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "Independent agency buys a rival's lettings portfolio",
-    "url": "https://propertyindustryeye.com/independent-agency-completes-acquisition-of-rivals-lettings-portfolio/",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "Lloyds says the economy is hitting house prices hard",
-    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/house-prices-hit-by-steepest-drop-in-three-years/?utm_source=rss&utm_medium=rss&utm_campaign=house-prices-hit-by-steepest-drop-in-three-years",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "LRG says upfront information helps buyers commit",
-    "url": "https://thenegotiator.co.uk/news/products-services-news/upfront-information-may-speed-up-buyer-offers-claim/?utm_source=rss&utm_medium=rss&utm_campaign=upfront-information-may-speed-up-buyer-offers-claim",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "Virelle says landlords who held on are doing well",
-    "url": "https://thenegotiator.co.uk/news/rental-market/landlords-who-decide-not-to-sell-benefit-from-stronger-demand-and-higher-yields/?utm_source=rss&utm_medium=rss&utm_campaign=landlords-who-decide-not-to-sell-benefit-from-stronger-demand-and-higher-yields",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "HSPG splits in two as founders go their own way",
-    "url": "https://www.propertyweek.com/news/hspg-to-demerge-as-founders-establish-new-independent-businesses",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "Savills says prime London is facing the heaviest price pressure, with more falls forecast for 2027.",
-    "url": "https://propertyindustryeye.com/estate-agents-face-another-year-of-falling-prime-house-prices-savills-warns/",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "Stow Brothers has opened its sixth office, in Islington, with an art exhibition and launch on Upper Street.",
-    "url": "https://thenegotiator.co.uk/news/agencies-people-news/the-stow-brothers-opens-sixth-office-in-islington/?utm_source=rss&utm_medium=rss&utm_campaign=the-stow-brothers-opens-sixth-office-in-islington",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "An estate agency group sponsored an FA Cup tie that went to five goals, with the non-league underdogs coming agonisingly close to an upset.",
-    "url": "https://propertyindustryeye.com/estate-agency-group-backs-fa-cup-underdogs-in-five-goal-thriller/",
-    "date": "2026-11-09"
-  },
-  {
-    "headline": "Government U-turns on gas boiler ban",
-    "url": "https://thenegotiator.co.uk/news/regulation-law-news/government-u-turns-on-gas-boiler-ban/?utm_source=rss&utm_medium=rss&utm_campaign=government-u-turns-on-gas-boiler-ban",
-    "date": "2026-11-10"
-  },
-  {
-    "headline": "Gleeson warns that first-time buyer scheme will stall sales",
-    "url": "https://thenegotiator.co.uk/news/land-new-homes/housebuilders-warn-first-time-buyer-scheme-will-stall-market/?utm_source=rss&utm_medium=rss&utm_campaign=housebuilders-warn-first-time-buyer-scheme-will-stall-market",
-    "date": "2026-11-10"
-  },
-  {
-    "headline": "Bridging lending rises as landlords buy investment property",
-    "url": "https://thenegotiator.co.uk/news/products-services-news/bridging-lending-rises-as-landlords-buy-investment-property/?utm_source=rss&utm_medium=rss&utm_campaign=bridging-lending-rises-as-landlords-buy-investment-property",
-    "date": "2026-11-10"
-  },
-  {
-    "headline": "Skipton joins digital homebuying service",
-    "url": "https://thenegotiator.co.uk/news/products-services-news/skipton-joins-digital-homebuying-service/?utm_source=rss&utm_medium=rss&utm_campaign=skipton-joins-digital-homebuying-service",
-    "date": "2026-11-10"
-  },
-  {
-    "headline": "Brokers say too much time is wasted chasing conveyancers for updates on property transactions, according to research. If that's your world, you'll know the feeling.",
-    "url": "https://thenegotiator.co.uk/news/products-services-news/brokers-express-frustration-with-conveyancing-process/?utm_source=rss&utm_medium=rss&utm_campaign=brokers-express-frustration-with-conveyancing-process",
-    "date": "2026-11-10"
-  },
-  {
-    "headline": "Growing compliance is pushing more landlords towards letting agents, but plenty still self-manage, according to research by August. Compliance is the angle to lean on with clients who are still going it alone.",
-    "url": "https://thenegotiator.co.uk/news/rental-market/landlords-reveal-main-reasons-for-using-letting-agents/?utm_source=rss&utm_medium=rss&utm_campaign=landlords-reveal-main-reasons-for-using-letting-agents",
-    "date": "2026-11-10"
-  },
-  {
-    "headline": "Landlords plan rent hikes at the earliest opportunity",
-    "url": "https://thenegotiator.co.uk/news/rental-market/landlords-plan-rent-hikes-at-soonest-opportunity/?utm_source=rss&utm_medium=rss&utm_campaign=landlords-plan-rent-hikes-at-soonest-opportunity",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "Agents warned about Data Subject Access Requests",
-    "url": "https://thenegotiator.co.uk/news/regulation-law-news/agents-must-take-data-subject-access-requests-seriously-warning/?utm_source=rss&utm_medium=rss&utm_campaign=agents-must-take-data-subject-access-requests-seriously-warning",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "Tenants face tougher rent affordability in many areas",
-    "url": "https://thenegotiator.co.uk/news/rental-market/tenants-face-tougher-rent-affordability-in-many-areas/?utm_source=rss&utm_medium=rss&utm_campaign=tenants-face-tougher-rent-affordability-in-many-areas",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "Sowerbys acquires Birds Estate Agents' lettings portfolio",
-    "url": "https://thenegotiator.co.uk/news/agencies-people-news/sowerbys-acquires-birds-estate-agents-lettings-portfolio/?utm_source=rss&utm_medium=rss&utm_campaign=sowerbys-acquires-birds-estate-agents-lettings-portfolio",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "Valuation reports are too time consuming, say agents",
-    "url": "https://thenegotiator.co.uk/news/products-services-news/estate-agents-admit-valuation-reports-too-time-consuming/?utm_source=rss&utm_medium=rss&utm_campaign=estate-agents-admit-valuation-reports-too-time-consuming",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "IRES REIT accepts Barings' \u20ac731m takeover offer",
-    "url": "https://www.propertyweek.com/news/ires-reit-accepts-barings-e731m-takeover-offer",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "Renaker unveils plans for 54-storey Manchester residential tower",
-    "url": "https://www.propertyweek.com/news/renaker-unveils-plans-for-54-storey-manchester-residential-tower",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "Sowerbys' Birds deal aside, the London outlook blog from Trevor Abrahmsohn sees a year of uncertainty across sales, lettings and prime values. Opinion, so weigh it accordingly.",
-    "url": "https://thenegotiator.co.uk/guest-blog/blog-predictions-for-the-london-property-market/?utm_source=rss&utm_medium=rss&utm_campaign=blog-predictions-for-the-london-property-market",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "IMLA analysis looks at how higher rental income tax could push landlords' investment decisions since the Budget. Worth a read if you're advising anyone with a buy-to-let.",
-    "url": "https://thenegotiator.co.uk/news/rental-market/landlords-face-fresh-decisions-over-rental-returns-as-budget-widens-tax-gap/?utm_source=rss&utm_medium=rss&utm_campaign=landlords-face-fresh-decisions-over-rental-returns-as-budget-widens-tax-gap",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "Strettons has hired Higgins from Glenny, where he spent 24 years, to strengthen its I&L team. Hiring news, but the north and east London experience is the bit that counts.",
-    "url": "https://www.propertyweek.com/news/strettons-strengthens-il-team-by-hiring-higgins",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "Government plans a roadmap for older people's housing within 12 months, per its response to the OPHT taskforce. Slow, but on the record.",
-    "url": "https://www.propertyweek.com/news/government-plans-roadmap-for-old-peoples-housing-in-opht-response",
-    "date": "2026-11-11"
-  },
-  {
-    "headline": "RICS sales outlook hits a three-year low",
-    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/home-sales-outlook-hits-three-year-low-as-rates-rise-rics/?utm_source=rss&utm_medium=rss&utm_campaign=home-sales-outlook-hits-three-year-low-as-rates-rise-rics",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Scrap the Mansion Tax before it starts, says wealth boss",
-    "url": "https://thenegotiator.co.uk/news/regulation-law-news/scrap-mansion-tax-before-it-starts-says-wealth-boss/?utm_source=rss&utm_medium=rss&utm_campaign=scrap-mansion-tax-before-it-starts-says-wealth-boss",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Rayner's housing board gets its first meeting next week",
-    "url": "https://www.propertyweek.com/news/rayner-to-host-housing-board-with-developers-and-local-leaders",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Prime London sales slump as price cuts mount",
-    "url": "https://propertyindustryeye.com/prime-london-sales-slump-as-price-cuts-mount-and-rents-rise-5/",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Buy-to-let warning sign as new property company formations plunge 25%",
-    "url": "https://propertyindustryeye.com/buy-to-let-warning-sign-as-new-property-company-formations-plunge-25/",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Savills gets into Bath lettings",
-    "url": "https://propertyindustryeye.com/savills-strengthens-bath-operation-with-new-lettings-department/",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Estate agency giant unveils rebrand after rapid expansion",
-    "url": "https://propertyindustryeye.com/estate-agency-giant-unveils-rebrand-following-rapid-expansion/",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Taylor Wimpey: the autumn selling season has been subdued",
-    "url": "https://www.propertyweek.com/news/taylor-wimpey-sales-rates-dip-with-profits-expected-to-come-in-at-lower-end-of-expectations",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Agents' pay is losing to inflation",
-    "url": "https://thenegotiator.co.uk/news/agencies-people-news/estate-agents-see-earnings-fall-behind-inflation-rate/?utm_source=rss&utm_medium=rss&utm_campaign=estate-agents-see-earnings-fall-behind-inflation-rate",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "ClearScore wants rent to count for mortgages",
-    "url": "https://thenegotiator.co.uk/news/rental-market/financial-giant-offers-free-rent-payment-reporting-service-to-tenants/?utm_source=rss&utm_medium=rss&utm_campaign=financial-giant-offers-free-rent-payment-reporting-service-to-tenants",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Birmingham's \u00a32.2bn Ladywood regeneration axed",
-    "url": "https://www.propertyweek.com/news/birminghams-2-2bn-ladywood-regeneration-plans-canned-over-viability-pressures",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "LRG says its corporate landlord base is still confident about expanding, six months after the Renters' Rights Act.",
-    "url": "https://thenegotiator.co.uk/news/rental-market/professional-landlords-plan-to-expand-despite-renters-rights-act-fears/?utm_source=rss&utm_medium=rss&utm_campaign=professional-landlords-plan-to-expand-despite-renters-rights-act-fears",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Stow Brothers has opened its sixth office, in Islington, with an art exhibition thrown in.",
-    "url": "https://propertyindustryeye.com/ambitious-franchisees-secure-third-estate-agency-office-in-latest-acquisition/",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "The Guild has launched an AI training series for agents covering practical uses, marketing and compliance risks.",
-    "url": "https://propertyindustryeye.com/the-guild-launches-ai-training-series-for-estate-agents/",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Seneca has acquired Lawnswood Business Park in Leeds and will refurbish it into smaller, fitted office suites.",
-    "url": "https://www.propertyweek.com/news/seneca-acquires-lawnswood-business-park",
-    "date": "2026-11-12"
-  },
-  {
-    "headline": "Leasehold reforms revealed: more rights to challenge service charges",
-    "url": "https://thenegotiator.co.uk/news/regulation-law-news/leasehold-charges-latest-reforms-revealed-by-prime-minister/?utm_source=rss&utm_medium=rss&utm_campaign=leasehold-charges-latest-reforms-revealed-by-prime-minister",
-    "date": "2026-11-13"
-  },
-  {
-    "headline": "Evictions surge after the Renters' Rights Act",
-    "url": "https://thenegotiator.co.uk/news/regulation-law-news/evictions-surge-after-renters-rights-act-introduced/?utm_source=rss&utm_medium=rss&utm_campaign=evictions-surge-after-renters-rights-act-introduced",
-    "date": "2026-11-13"
-  },
-  {
-    "headline": "Freeholders branded a 'property mafia' by leasehold campaigner",
-    "url": "https://thenegotiator.co.uk/news/regulation-law-news/freeholders-are-branded-a-property-mafia-by-leasehold-campaigner/?utm_source=rss&utm_medium=rss&utm_campaign=freeholders-are-branded-a-property-mafia-by-leasehold-campaigner",
-    "date": "2026-11-13"
-  },
-  {
-    "headline": "Autumn Budget has 'dented buyer confidence'",
-    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/autumn-budget-has-dented-buyer-confidence/?utm_source=rss&utm_medium=rss&utm_campaign=autumn-budget-has-dented-buyer-confidence",
-    "date": "2026-11-13"
-  },
-  {
-    "headline": "Mortgage repossessions fall 20% for a second straight drop",
-    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/mortgage-repossessions-fall-20-in-second-consecutive-drop/?utm_source=rss&utm_medium=rss&utm_campaign=mortgage-repossessions-fall-20-in-second-consecutive-drop",
-    "date": "2026-11-13"
-  },
-  {
-    "headline": "First-time buyer enquiries down 27% since the rate hike",
-    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/first-time-buyer-enquiries-have-dropped-since-interest-rate-hike/?utm_source=rss&utm_medium=rss&utm_campaign=first-time-buyer-enquiries-have-dropped-since-interest-rate-hike",
-    "date": "2026-11-13"
-  },
-  {
-    "headline": "Franchise group says its new look reflects growth",
-    "url": "https://thenegotiator.co.uk/news/the-property-franchise-group-refreshes-corporate-brand-identity/?utm_source=rss&utm_medium=rss&utm_campaign=the-property-franchise-group-refreshes-corporate-brand-identity",
-    "date": "2026-11-13"
-  },
-  {
-    "headline": "Rightmove says the Friday 13th effect may mean fewer people moving house today. Superstition: beaten by a calendar.",
-    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/the-property-superstitions-behind-friday-13th/?utm_source=rss&utm_medium=rss&utm_campaign=the-property-superstitions-behind-friday-13th",
-    "date": "2026-11-13"
-  },
-  {
-    "headline": "BBC experts warn that using AI to enhance property photos can go too far and mislead buyers. The 'housefishing' trend needs a rulebook.",
-    "url": "https://www.bbc.co.uk/news/articles/cm62y0wrnz9zo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-13"
-  },
-  {
-    "headline": "BBC video asks New York renters what they pay, and one says their window faces a brick wall. Unrelated to Britain, but the vibe is familiar.",
-    "url": "https://www.bbc.co.uk/news/videos/c6wy9j9v7nl7o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-13"
-  },
-  {
-    "headline": "Hot summer, cracked walls: subsidence claims are surging",
-    "url": "https://www.theguardian.com/business/2026/nov/13/uk-insurer-rise-in-subsidence-claims-aviva-hastings-direct-axa",
-    "date": "2026-11-14"
-  },
-  {
-    "headline": "Microsoft outage leaves agents and public services scrambling",
-    "url": "https://www.theguardian.com/technology/2026/nov/13/how-microsoft-outage-has-affected-key-public-services-in-the-uk",
-    "date": "2026-11-14"
-  },
-  {
-    "headline": "Homes for sale near cosy pubs, from a Cornish cottage close to a Doc Martin filming location to a central London duplex sitting above a historic pub. Good material for a Sunday scroll and a nice tool for pitching the lifestyle angle to buyers.",
-    "url": "https://www.theguardian.com/money/gallery/2026/nov/13/homes-for-sale-close-to-cosy-pubs-in-england-in-pictures",
-    "date": "2026-11-14"
-  },
-  {
-    "headline": "Insurers are seeing the subsidence wave first, so if clients ask why their premiums are moving, the claims data is the reason to point to.",
-    "url": "https://www.theguardian.com/business/2026/nov/13/uk-insurer-rise-in-subsidence-claims-aviva-hastings-direct-axa",
-    "date": "2026-11-14"
-  },
-  {
     "headline": "Sellers cut asking prices as high mortgage rates restrict buying power",
     "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/sellers-cut-asking-prices-as-high-mortgage-rates-restrict-buying-power/?utm_source=rss&utm_medium=rss&utm_campaign=sellers-cut-asking-prices-as-high-mortgage-rates-restrict-buying-power",
     "date": "2026-11-16"
@@ -638,5 +243,60 @@
     "headline": "Property Industry EYE asks where BestAgent goes from here after the Yopa exit. Good question, and the answer probably depends on who else is holding a seat.",
     "url": "https://propertyindustryeye.com/another-blow-for-charlie-lamdin-as-yopa-boss-quits-bestagent-board/",
     "date": "2026-11-20"
+  },
+  {
+    "headline": "Vistry's shares fall 60% as losses deepen and it goes looking for \u00a3500m",
+    "url": "https://www.propertyweek.com/news/vistrys-shares-fall-over-60-as-it-looks-to-raise-500m-in-equity",
+    "date": "2026-11-30"
+  },
+  {
+    "headline": "430,000 homeowners face a \u00a3500-plus monthly jump, says the Bank",
+    "url": "https://www.theguardian.com/money/2026/nov/26/430000-uk-homeowners-500-jump-monthly-mortgage-payments-bank-of-england-interest-rates",
+    "date": "2026-11-30"
+  },
+  {
+    "headline": "Rayner goes after Galliard over the Caxton Works evacuation",
+    "url": "https://www.propertyweek.com/news/rayner-takes-aim-at-galliard-over-evacuation-reimbursements",
+    "date": "2026-11-30"
+  },
+  {
+    "headline": "Transactions fell 8% in October",
+    "url": "https://propertyindustryeye.com/uk-property-transactions-fell-8-in-october/",
+    "date": "2026-11-30"
+  },
+  {
+    "headline": "Zoopla says affordability heads for a 25-year low",
+    "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
+    "date": "2026-11-30"
+  },
+  {
+    "headline": "LRG buys a major London agency business",
+    "url": "https://propertyindustryeye.com/lrg-acquires-major-estate-agency-business/",
+    "date": "2026-11-30"
+  },
+  {
+    "headline": "Zoopla's Richard Donnell puts lettings ahead of sales",
+    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/lettings-worth-4-4bn-to-agents-against-3-8bn-sales/?utm_source=rss&utm_medium=rss&utm_campaign=lettings-worth-4-4bn-to-agents-against-3-8bn-sales",
+    "date": "2026-11-30"
+  },
+  {
+    "headline": "BestAgent doubles down as agents demand its property images come down",
+    "url": "https://propertyindustryeye.com/bestagent-doubles-down-as-furious-estate-agents-demand-removal-of-property-images/",
+    "date": "2026-11-30"
+  },
+  {
+    "headline": "New rental portal offers 250 free listings to agents",
+    "url": "https://propertyindustryeye.com/new-rental-property-portal-launches-with-250-free-listings-for-agents/",
+    "date": "2026-11-30"
+  },
+  {
+    "headline": "Nationwide has launched a 1% deposit mortgage, so first-time buyers could get on the ladder earlier than planned.",
+    "url": "https://propertyindustryeye.com/nationwide-launches-1-deposit-mortgage/",
+    "date": "2026-11-30"
+  },
+  {
+    "headline": "Almost half of homes for sale have already had a price cut, according to Homebuyer.Agency's Daniel Clarke.",
+    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/almost-half-of-homes-for-sale-have-already-had-an-asking-price-cut/?utm_source=rss&utm_medium=rss&utm_campaign=almost-half-of-homes-for-sale-have-already-had-an-asking-price-cut",
+    "date": "2026-11-30"
   }
 ]

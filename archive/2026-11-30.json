@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-30",
+  "subject": "[Prop Digest] Vistry shares drop 60%. Nobody's popping champagne.",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 60,
+  "test": false,
+  "opener": "Monday, and Vistry has had a brutal open. Plus the Bank of England says half a million of us face a nasty surprise at remortgage time. Coffee's hot, the news isn't.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Vistry warned that its 2026 losses will exceed the £345m it previously guided to, and it wants to raise £500m in new equity. The share price fell 60% on the news. **Why it matters:** a housebuilder raising equity this heavily, after a hit like this, is in a tight spot, and the restructuring (office closures and job cuts) clearly isn't the end of it. Watch the terms of the raise, because heavy dilution would tell you how stretched the balance sheet is.",
+      "url": "https://www.propertyweek.com/news/vistrys-shares-fall-over-60-as-it-looks-to-raise-500m-in-equity",
+      "source": "Property Week",
+      "headline": "Vistry's shares fall 60% as losses deepen and it goes looking for £500m"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "The Bank of England says about 6.5 million of the 7 million borrowers coming off fixed deals before December 2029 will need extra money each month, and more than 400,000 face a rise of £500 or more. **So what:** this is the cost-of-living story your clients will raise at every valuation for the next three years.",
+      "url": "https://www.theguardian.com/money/2026/nov/26/430000-uk-homeowners-500-jump-monthly-mortgage-payments-bank-of-england-interest-rates",
+      "source": "Guardian Property",
+      "headline": "430,000 homeowners face a £500-plus monthly jump, says the Bank"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "The housing secretary has written to Galliard's chairman, Stephen Conway, demanding residents be reimbursed \"without delay\" after they were evacuated from its east London site. Ministers naming a developer like this shows building safety is still the government's biggest stick.",
+      "url": "https://www.propertyweek.com/news/rayner-takes-aim-at-galliard-over-evacuation-reimbursements",
+      "source": "Property Week",
+      "headline": "Rayner goes after Galliard over the Caxton Works evacuation"
+    },
+    {
+      "section": "The numbers",
+      "text": "UK property transactions dropped 8% in October. Lower energy prices next year could bring interest rates down with them, which might be the only thing that cheers this market up.",
+      "url": "https://propertyindustryeye.com/uk-property-transactions-fell-8-in-october/",
+      "source": "Property Industry EYE",
+      "headline": "Transactions fell 8% in October"
+    },
+    {
+      "section": "The numbers",
+      "text": "Zoopla expects the ratio of house prices to incomes to fall from 6.5 in 2022 to 5.5 by the end of 2027, the lowest since 2002. Cheaper relative to pay sounds nice until you see that mortgage costs are doing much of the work.",
+      "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
+      "source": "Guardian Property",
+      "headline": "Zoopla says affordability heads for a 25-year low"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "LRG's network will grow to more than 100 residential offices across Greater London. Every acquisition like this makes the big groups harder to undercut.",
+      "url": "https://propertyindustryeye.com/lrg-acquires-major-estate-agency-business/",
+      "source": "Property Industry EYE",
+      "headline": "LRG buys a major London agency business"
+    },
+    {
+      "section": "Who said what",
+      "text": "Speaking at The Negotiator Conference, Donnell said lettings and management make up 54% of an £8.2bn total, worth £4.4bn to agents against £3.8bn from sales. Good news if you have a lettings book, less so if you're counting on sales to carry you through 2027.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/lettings-worth-4-4bn-to-agents-against-3-8bn-sales/?utm_source=rss&utm_medium=rss&utm_campaign=lettings-worth-4-4bn-to-agents-against-3-8bn-sales",
+      "source": "The Negotiator",
+      "headline": "Zoopla's Richard Donnell puts lettings ahead of sales"
+    },
+    {
+      "section": "Challengers",
+      "text": "Estate agents want BestAgent to remove property images, and it isn't backing down. This is the same row that cost Yopa's boss his advisory board seat last week. **My take:** the more it pushes, the more agents will organise against it.",
+      "url": "https://propertyindustryeye.com/bestagent-doubles-down-as-furious-estate-agents-demand-removal-of-property-images/",
+      "source": "Property Industry EYE",
+      "headline": "BestAgent doubles down as agents demand its property images come down"
+    },
+    {
+      "section": "Challengers",
+      "text": "A new player is entering the UK rental market with no subscription, aimed at letting agents and landlords. Free for the first 250 listings is a cheeky way to take share from the incumbents.",
+      "url": "https://propertyindustryeye.com/new-rental-property-portal-launches-with-250-free-listings-for-agents/",
+      "source": "Property Industry EYE",
+      "headline": "New rental portal offers 250 free listings to agents"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Nationwide has launched a 1% deposit mortgage, so first-time buyers could get on the ladder earlier than planned.",
+      "text": "Nationwide has launched a 1% deposit mortgage, so first-time buyers could get on the ladder earlier than planned.",
+      "url": "https://propertyindustryeye.com/nationwide-launches-1-deposit-mortgage/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Almost half of homes for sale have already had a price cut, according to Homebuyer.Agency's Daniel Clarke.",
+      "text": "Almost half of homes for sale have already had a price cut, according to Homebuyer.Agency's Daniel Clarke.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/almost-half-of-homes-for-sale-have-already-had-an-asking-price-cut/?utm_source=rss&utm_medium=rss&utm_campaign=almost-half-of-homes-for-sale-have-already-had-an-asking-price-cut",
+      "source": "The Negotiator"
+    }
+  ],
+  "problems": [],
+  "words": 604
+}
