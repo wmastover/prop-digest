@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-01",
+  "subject": "[Prop Digest] Fixed rates have more than doubled. Ouch.",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 8,
+  "test": false,
+  "opener": "Tuesday, and anyone who fixed in late 2021 is about to get a nasty surprise. Plus a bit of good news on approvals, which is a small mercy. Coffee's hot, and the sums aren't.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Borrowers coming off five-year deals taken in November 2021 now face an average rate of 6%, up from 2.63%, according to Moneyfacts. That's the kind of jump that turns a routine remortgage into a budget crisis, and it's landing on real households right now. **Why it matters:** this is the cliff edge the market has been talking about for two years. Expect some of these borrowers to be pushed into selling and others to sit tight and cut back, so watch for it in the transaction data over the next few months.",
+      "url": "https://thenegotiator.co.uk/news/products-services-news/mortgage-shock-as-five-year-fixed-rates-more-than-double/?utm_source=rss&utm_medium=rss&utm_campaign=mortgage-shock-as-five-year-fixed-rates-more-than-double",
+      "source": "The Negotiator",
+      "headline": "Mortgage shock as five-year fixed rates more than double"
+    },
+    {
+      "section": "The numbers",
+      "text": "Bank of England data shows mortgage approvals rose during October. The figure is still below the six-month average, so this is a bounce, not a recovery. **Why it matters:** a rise is welcome, but one month doesn't make a trend, and agents will want to see the next few releases before they start popping corks.",
+      "url": "https://thenegotiator.co.uk/news/products-services-news/hope-for-buyer-demand-as-mortgage-approvals-rise/?utm_source=rss&utm_medium=rss&utm_campaign=hope-for-buyer-demand-as-mortgage-approvals-rise",
+      "source": "The Negotiator",
+      "headline": "Hope for buyer demand as mortgage approvals rise"
+    },
+    {
+      "section": "The numbers",
+      "text": "GetAgent's Colby Short says there are encouraging signs of growth in southern property markets compared with the north. The write-up is light on detail, so treat it as a direction of travel rather than a hard number.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/southern-sales-are-catching-up-with-the-north-research/?utm_source=rss&utm_medium=rss&utm_campaign=southern-sales-are-catching-up-with-the-north-research",
+      "source": "The Negotiator",
+      "headline": "Southern sales are catching up with the north"
+    },
+    {
+      "section": "The numbers",
+      "text": "Propertymark figures show more properties have been removed from the rental market so far in 2026. Landlords leaving is exactly what you'd expect when costs bite, and it tightens supply for whoever stays. **Why it matters:** fewer homes on the market can keep rents firm even while demand softens, so it's worth keeping an eye on both sides of that equation.",
+      "url": "https://thenegotiator.co.uk/news/associations-bodies-news/rentals-pulled-from-market-up-9-this-year/?utm_source=rss&utm_medium=rss&utm_campaign=rentals-pulled-from-market-up-9-this-year",
+      "source": "The Negotiator",
+      "headline": "Rentals pulled from market up 9% this year"
+    },
+    {
+      "section": "The numbers",
+      "text": "Aviram Shahar of Lendlord says the gap between HMO yields and other rental properties is now significant, with HMOs topping 10%. **Why it matters:** that's a big pull for investors, though a headline yield says nothing about the licensing and management headaches that come with it. Read the number as a sales pitch until you've checked the costs.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/hmo-yields-now-top-10-well-ahead-of-other-rentals/?utm_source=rss&utm_medium=rss&utm_campaign=hmo-yields-now-top-10-well-ahead-of-other-rentals",
+      "source": "The Negotiator",
+      "headline": "HMO yields top 10%, well ahead of other rentals"
+    },
+    {
+      "section": "Who said what",
+      "text": "Ben Beadle, chief executive of the National Residential Landlords Association, says there are only so many costs landlords can absorb. Landlord costs are up 43% over a decade, outpacing inflation. Expect that to be the NRLA's line for a while, and it's a fair bet it lands with landlords who are already deciding whether to stay in the game.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/landlord-costs-outpace-inflation-amid-43-hike-over-a-decade/?utm_source=rss&utm_medium=rss&utm_campaign=landlord-costs-outpace-inflation-amid-43-hike-over-a-decade",
+      "source": "The Negotiator",
+      "headline": "Landlords say costs have hit their limit"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Watling has sold two office assets in Warwick and Fareham for £26m, as part of the wind-down of the Augusta RE fund. Together they total almost 180,000 sq ft and produce £3.4m in annual rent. Commercial, so only of interest if you're tracking fund exits.",
+      "url": "https://www.propertyweek.com/news/watling-sells-two-office-assets-for-26m-as-part-of-augusta-re-fund-wind-down",
+      "source": "Property Week",
+      "headline": "Watling sells two offices for £26m"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Signable has added Qualified Electronic Signatures to its platform for more complex property signing requirements.",
+      "text": "Signable has added Qualified Electronic Signatures to its platform for more complex property signing requirements.",
+      "url": "https://thenegotiator.co.uk/news/proptech/signable-adds-qes-to-support-higher-assurance-property-transactions/?utm_source=rss&utm_medium=rss&utm_campaign=signable-adds-qes-to-support-higher-assurance-property-transactions",
+      "source": "The Negotiator"
+    }
+  ],
+  "problems": [],
+  "words": 549
+}
