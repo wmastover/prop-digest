@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-03",
+  "subject": "[Prop Digest] Ministers won't budge on re-lets",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 22,
+  "test": false,
+  "opener": "Thursday, and the Government has told MPs it won't soften the new re-letting rules. Otherwise it's a commercial-heavy day, with a housebuilder warning on profits and a leasehold block that's been without a lift for four weeks. Coffee's black. The mood's grim.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Housing Minister Matthew Pennycook told MPs the Government isn't prepared to weaken the new restrictions around re-lets. That's the answer landlords and agents were hoping wouldn't come. **Why it matters:** if you're pricing a rental or planning a turnover, assume the tighter rules are staying. The article is short, so I can't tell you exactly what the restrictions cover, but the direction of travel is clear.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/government-refuses-to-change-re-letting-rules/?utm_source=rss&utm_medium=rss&utm_campaign=government-refuses-to-change-re-letting-rules",
+      "source": "The Negotiator",
+      "headline": "Government refuses to change re-letting rules"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Lynn Sweet paid £145,000 for a four-bedroom cottage on the Norfolk coast in August, then the council said it wants to tear it down. The Guardian reports thousands of coastal homes face the same fate, and residents are demanding more protection. **Why it matters:** if you're selling on the coast, this is the material information question nobody wants to answer on the day.",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/dream-home-falling-off-a-cliff-uk",
+      "source": "Guardian Property",
+      "headline": "Dream cottage, wrecking ball: the Hemsby problem"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "Jitty's Graham Paterson says listings should describe the commute and parking spaces, because those are what buyers outside London are searching for. **Why it matters:** if your listings still lead with the station, you're answering a question nobody asked.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/parking-beats-train-platforms-for-property-searches-outside-london/?utm_source=rss&utm_medium=rss&utm_campaign=parking-beats-train-platforms-for-property-searches-outside-london",
+      "source": "The Negotiator",
+      "headline": "Parking beats train platforms for property searches outside London"
+    },
+    {
+      "section": "Who said what",
+      "text": "UK Finance's Eric Leenders says consumers are thinking twice before making \"the most major of major purchases\". The summary doesn't give the data behind it, so treat it as a mood reading, not a measurement. **My take:** when the lender trade body starts talking about confidence, the numbers are usually about to confirm it.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/plunging-confidence-hits-property-market-banks-warn/?utm_source=rss&utm_medium=rss&utm_campaign=plunging-confidence-hits-property-market-banks-warn",
+      "source": "The Negotiator",
+      "headline": "“Plunging confidence”, say the banks"
+    },
+    {
+      "section": "Challengers",
+      "text": "Oliver Hamilton has joined KnokKnok as its first Founding Partner Broker, bringing London and wider market connections with him. Small hire, but it shows the challengers are still recruiting people who know the patch.",
+      "url": "https://thenegotiator.co.uk/movers-and-shakers/netflixs-buying-london-broker-joins-knokknok/?utm_source=rss&utm_medium=rss&utm_campaign=netflixs-buying-london-broker-joins-knokknok",
+      "source": "The Negotiator",
+      "headline": "Netflix's Buying London broker joins KnokKnok"
+    },
+    {
+      "section": "PropTech money",
+      "text": "Re-Leased, an AI-powered property management platform, has secured £92m of investment. Its Tom Wallace says FTV's expertise in vertical markets and experience helping technology companies scale internationally make it an ideal partner. It's a commercial platform, so the read-across to residential is indirect.",
+      "url": "https://www.propertyweek.com/news/ai-powered-commercial-property-platform-re-leased-secures-92m-investment",
+      "source": "Property Week",
+      "headline": "Re-Leased lands £92m for AI property management"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "The housebuilder says full-year profit will fall around 40% in what it calls an \"exceptionally challenging\" market, after a nearly 30% dip in the half year to October. **Why it matters:** when a big builder's profits fall this fast, expect slower land buying and more cautious site launches.",
+      "url": "https://www.propertyweek.com/news/berkeley-expects-40-profit-drop-in-exceptionally-challenging-market",
+      "source": "Property Week",
+      "headline": "Berkeley expects a 40% profit drop"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Work on the green developer's 685-home timber scheme looks set to stop after its lender demanded repayment of its loan. One to watch for how a stalled site gets finished, or doesn't.",
+      "url": "https://www.propertyweek.com/news/human-natures-phoenix-scheme-drawing-to-a-close-over-debt-issues",
+      "source": "Property Week",
+      "headline": "Human Nature's Sussex Phoenix scheme 'in jeopardy'"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Annington has appointed Christian-West, who has 25 years in property and was responsible for a £1.5bn development programme and roughly 6,500 BTR homes at Get Living.",
+      "url": "https://www.propertyweek.com/news/annington-hires-ex-get-living-coo-christian-west-as-chief-executive",
+      "source": "Property Week",
+      "headline": "Annington hires ex-Get Living COO as chief executive"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Geraghty joined the Association of Rental Living as chief executive in 2022 and oversaw its 2024 rebrand from the UK Apartment Association. The summary doesn't say why he's going.",
+      "url": "https://www.propertyweek.com/news/arl-chief-executive-brendan-geraght-steps-down",
+      "source": "Property Week",
+      "headline": "ARL chief executive Brendan Geraghty steps down"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Propertymark's chief executive picked up an Outstanding Achievement Award for 34 years in the industry.",
+      "text": "Propertymark's chief executive picked up an Outstanding Achievement Award for 34 years in the industry.",
+      "url": "https://thenegotiator.co.uk/news/agencies-people-news/propertymark-chief-wins-outstanding-achievement-award/?utm_source=rss&utm_medium=rss&utm_campaign=propertymark-chief-wins-outstanding-achievement-award",
+      "source": "The Negotiator"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "PEXA has launched Qualified Electronic Signatures, so mortgage deeds can be signed digitally. Its Krystle Kocik says that should speed up transactions.",
+      "text": "PEXA has launched Qualified Electronic Signatures, so mortgage deeds can be signed digitally. Its Krystle Kocik says that should speed up transactions.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/pexa-expands-digital-property-transaction-capability-with-qes-launch/?utm_source=rss&utm_medium=rss&utm_campaign=pexa-expands-digital-property-transaction-capability-with-qes-launch",
+      "source": "The Negotiator"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Council wants a development partner for the £1bn Remaking Morden project, covering 1,500 homes across three sites.",
+      "text": "Council wants a development partner for the £1bn Remaking Morden project, covering 1,500 homes across three sites.",
+      "url": "https://www.propertyweek.com/news/merton-seeks-development-partner-for-1bn-morden-regeneration",
+      "source": "Property Week"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Bruntwood SciTech has dropped its £200m White City life science plans, citing London development conditions that left the project unviable.",
+      "text": "Bruntwood SciTech has dropped its £200m White City life science plans, citing London development conditions that left the project unviable.",
+      "url": "https://www.propertyweek.com/news/bruntwood-scitech-drops-200m-white-city-life-science-plans",
+      "source": "Property Week"
+    }
+  ],
+  "problems": [],
+  "words": 713
+}

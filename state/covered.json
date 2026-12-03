@@ -1,60 +1,5 @@
 [
   {
-    "headline": "Price caps on Your First Home will leave many homes ineligible",
-    "url": "https://thenegotiator.co.uk/news/products-services-news/price-caps-set-to-exclude-homes-from-first-time-buyer-scheme/?utm_source=rss&utm_medium=rss&utm_campaign=price-caps-set-to-exclude-homes-from-first-time-buyer-scheme",
-    "date": "2026-11-18"
-  },
-  {
-    "headline": "Santander lifts first-time buyer borrowing to six times income",
-    "url": "https://thenegotiator.co.uk/news/products-services-news/boost-for-buyers-as-santander-raises-loan-to-income-ratio/?utm_source=rss&utm_medium=rss&utm_campaign=boost-for-buyers-as-santander-raises-loan-to-income-ratio",
-    "date": "2026-11-18"
-  },
-  {
-    "headline": "Rent arrears are now the top reason landlords seek possession",
-    "url": "https://thenegotiator.co.uk/news/rental-market/rent-arrears-is-top-reason-why-landlords-seek-possession/?utm_source=rss&utm_medium=rss&utm_campaign=rent-arrears-is-top-reason-why-landlords-seek-possession",
-    "date": "2026-11-18"
-  },
-  {
-    "headline": "OnTheMarket and Edward Mellor told to fix shared ownership ads",
-    "url": "https://thenegotiator.co.uk/news/marketing-news/onthemarket-and-large-agency-ordered-to-change-misleading-ads/?utm_source=rss&utm_medium=rss&utm_campaign=onthemarket-and-large-agency-ordered-to-change-misleading-ads",
-    "date": "2026-11-18"
-  },
-  {
-    "headline": "Propoly says credit history drives most referencing failures",
-    "url": "https://thenegotiator.co.uk/news/rental-market/bad-credit-linked-to-most-tenant-referencing-failures/?utm_source=rss&utm_medium=rss&utm_campaign=bad-credit-linked-to-most-tenant-referencing-failures",
-    "date": "2026-11-18"
-  },
-  {
-    "headline": "Landsec freezes major residential and office development for 18 months",
-    "url": "https://www.propertyweek.com/news/landsec-freezes-major-residential-and-office-development",
-    "date": "2026-11-18"
-  },
-  {
-    "headline": "Planning fee rises could hit SME housebuilders hardest",
-    "url": "https://www.propertyweek.com/news/planning-fee-rises-creates-further-uncertainty-newsteer-warns",
-    "date": "2026-11-18"
-  },
-  {
-    "headline": "Almacantar loses cladding cost appeal over Centre Point",
-    "url": "https://www.propertyweek.com/news/tribunal-dismisses-almacantars-bsa-appeal-to-recover-leaseholder-costs",
-    "date": "2026-11-18"
-  },
-  {
-    "headline": "Anthropic float could pour AI money into London's top end",
-    "url": "https://www.theguardian.com/business/2026/nov/17/millionaire-factory-anthropic-ipo-set-to-fuel-ai-gold-rush-in-londons-high-end-property-market",
-    "date": "2026-11-18"
-  },
-  {
-    "headline": "Connells Group is pledging 1,000 work experience placements for young people across its businesses.",
-    "url": "https://thenegotiator.co.uk/news/agencies-people-news/major-estate-agency-pledges-1000-work-experience-placements-for-young-people/?utm_source=rss&utm_medium=rss&utm_campaign=major-estate-agency-pledges-1000-work-experience-placements-for-young-people",
-    "date": "2026-11-18"
-  },
-  {
-    "headline": "Aaron Curtis argues managing agents should be judged on performance, not just cost, as leasehold reform gets going.",
-    "url": "https://thenegotiator.co.uk/guest-blog/reforms-leaseholders-want-better-run-not-just-cheaper/?utm_source=rss&utm_medium=rss&utm_campaign=reforms-leaseholders-want-better-run-not-just-cheaper",
-    "date": "2026-11-18"
-  },
-  {
     "headline": "Ground rents capped at \u00a3250 as leasehold bill enters Parliament",
     "url": "https://www.theguardian.com/society/2026/nov/18/leaseholders-in-england-and-wales-to-have-ground-rent-capped-in-2028",
     "date": "2026-11-19"
@@ -298,5 +243,75 @@
     "headline": "Colliers' head of rating John Webber has resigned after 26 years at the firm.",
     "url": "https://www.propertyweek.com/news/john-webber-leaves-colliers-after-26-years-at-the-business",
     "date": "2026-12-02"
+  },
+  {
+    "headline": "Government refuses to change re-letting rules",
+    "url": "https://thenegotiator.co.uk/news/regulation-law-news/government-refuses-to-change-re-letting-rules/?utm_source=rss&utm_medium=rss&utm_campaign=government-refuses-to-change-re-letting-rules",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "Dream cottage, wrecking ball: the Hemsby problem",
+    "url": "https://www.theguardian.com/environment/2026/dec/03/dream-home-falling-off-a-cliff-uk",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "Parking beats train platforms for property searches outside London",
+    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/parking-beats-train-platforms-for-property-searches-outside-london/?utm_source=rss&utm_medium=rss&utm_campaign=parking-beats-train-platforms-for-property-searches-outside-london",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "\u201cPlunging confidence\u201d, say the banks",
+    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/plunging-confidence-hits-property-market-banks-warn/?utm_source=rss&utm_medium=rss&utm_campaign=plunging-confidence-hits-property-market-banks-warn",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "Netflix's Buying London broker joins KnokKnok",
+    "url": "https://thenegotiator.co.uk/movers-and-shakers/netflixs-buying-london-broker-joins-knokknok/?utm_source=rss&utm_medium=rss&utm_campaign=netflixs-buying-london-broker-joins-knokknok",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "Re-Leased lands \u00a392m for AI property management",
+    "url": "https://www.propertyweek.com/news/ai-powered-commercial-property-platform-re-leased-secures-92m-investment",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "Berkeley expects a 40% profit drop",
+    "url": "https://www.propertyweek.com/news/berkeley-expects-40-profit-drop-in-exceptionally-challenging-market",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "Human Nature's Sussex Phoenix scheme 'in jeopardy'",
+    "url": "https://www.propertyweek.com/news/human-natures-phoenix-scheme-drawing-to-a-close-over-debt-issues",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "Annington hires ex-Get Living COO as chief executive",
+    "url": "https://www.propertyweek.com/news/annington-hires-ex-get-living-coo-christian-west-as-chief-executive",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "ARL chief executive Brendan Geraghty steps down",
+    "url": "https://www.propertyweek.com/news/arl-chief-executive-brendan-geraght-steps-down",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "Propertymark's chief executive picked up an Outstanding Achievement Award for 34 years in the industry.",
+    "url": "https://thenegotiator.co.uk/news/agencies-people-news/propertymark-chief-wins-outstanding-achievement-award/?utm_source=rss&utm_medium=rss&utm_campaign=propertymark-chief-wins-outstanding-achievement-award",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "PEXA has launched Qualified Electronic Signatures, so mortgage deeds can be signed digitally. Its Krystle Kocik says that should speed up transactions.",
+    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/pexa-expands-digital-property-transaction-capability-with-qes-launch/?utm_source=rss&utm_medium=rss&utm_campaign=pexa-expands-digital-property-transaction-capability-with-qes-launch",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "Council wants a development partner for the \u00a31bn Remaking Morden project, covering 1,500 homes across three sites.",
+    "url": "https://www.propertyweek.com/news/merton-seeks-development-partner-for-1bn-morden-regeneration",
+    "date": "2026-12-03"
+  },
+  {
+    "headline": "Bruntwood SciTech has dropped its \u00a3200m White City life science plans, citing London development conditions that left the project unviable.",
+    "url": "https://www.propertyweek.com/news/bruntwood-scitech-drops-200m-white-city-life-science-plans",
+    "date": "2026-12-03"
   }
 ]
