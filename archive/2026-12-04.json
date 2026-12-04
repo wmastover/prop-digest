@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-04",
+  "subject": "[Prop Digest] Housebuilders are nowhere near Labour's target",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 12,
+  "test": false,
+  "opener": "Friday, and it's a light one. The big news is that the UK's six biggest housebuilders are nowhere near the output Labour needs, and the rest is mostly commercial deals and a Peabody-style leasehold fight that didn't make the cut. Tea's stewed. So's the mood.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "The UK's six leading housebuilders completed an average of 64,041 homes a year between 2010 and 2025. The government's 1.5-million-homes target needs around 300,000 a year. **Why it matters:** the sector's biggest players have never come close to the pace the target needs, so any new housing plan that leans on them is starting from a deep hole. The headline's 94% output increase figure doesn't obviously tie to those two numbers, so check the full piece before quoting it.",
+      "url": "https://www.propertyweek.com/news/emabrgo-uks-biggest-housebuilders-need-to-increase-output-by-94-to-meet-labours-housing-target",
+      "source": "Property Week",
+      "headline": "Big six housebuilders are a long way short of Labour's 1.5 million homes"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "BestAgent has responded to Ed Mead with a fightback on estate agency practices. The write-up says key questions are still unanswered, and the summary doesn't say what those are. **Why it matters:** this is the latest round in a row that started with the Yopa exit from BestAgent's advisory board, and the detail is what you'd need to judge it.",
+      "url": "https://propertyindustryeye.com/eye-newsflash-bestagent-hits-back-at-ed-mead-but-key-questions-remain-unanswered/",
+      "source": "Property Industry EYE",
+      "headline": "BestAgent hits back at Ed Mead, but the questions are still open"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "National Air Traffic Services has bought the freehold of Affinity 3000A and 3000B at Solent Business Park, 96,303 sq ft of office space across the ground and two upper floors. Commercial, so it won't move your rent roll, but it's a big owner-occupier deal.",
+      "url": "https://www.propertyweek.com/news/nats-in-11m-swoop-for-offices-at-solent-business-park",
+      "source": "Property Week",
+      "headline": "NATS spends £11m on Solent offices"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "The company will move to Belgrove House after an 18-month fit-out, joining Anthropic, Google, OpenAI and Meta in the central London Knowledge Quarter. Big tech keeps stacking into King's Cross, which is good news for the area and bad news for anyone hoping Paddington's offices will refill quickly.",
+      "url": "https://www.propertyweek.com/news/microsoft-confirms-2028-move-from-paddington-to-kings-cross",
+      "source": "Property Week",
+      "headline": "Microsoft confirms 2028 move from Paddington to King's Cross"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "The Greenline Studios scheme near Brighton station will also include 25,875 sq ft of commercial space. Co-living is a build-to-rent cousin, so it's one to watch if you care about how the rental pipeline is shaping up.",
+      "url": "https://www.propertyweek.com/news/watkin-jones-wins-planning-for-336-co-living-units-in-brighton",
+      "source": "Property Week",
+      "headline": "Watkin Jones gets consent for 336 co-living homes in Brighton"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "BTG's real estate advisory arm has bought Bannon and Sigma Retail Partners for an initial £7.8m, giving it a first presence in the Republic of Ireland.",
+      "url": "https://www.propertyweek.com/news/btgs-real-estate-advisory-business-steps-into-ireland-with-double-acquisition",
+      "source": "Property Week",
+      "headline": "BTG Eddisons buys its way into Ireland"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Guardian's Aditya Chakrabortty says a \"silent crash\" is hitting the housing market and will get louder next year. It's a column, so it's his take, but it's a sharp one.",
+      "text": "Guardian's Aditya Chakrabortty says a \"silent crash\" is hitting the housing market and will get louder next year. It's a column, so it's his take, but it's a sharp one.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder",
+      "source": "Guardian Property"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "StandardX is taking 52,000 sq ft at Here East in Stratford, part of a wave of deep tech firms wanting high-power R&D space.",
+      "text": "StandardX is taking 52,000 sq ft at Here East in Stratford, part of a wave of deep tech firms wanting high-power R&D space.",
+      "url": "https://www.propertyweek.com/news/deep-tech-firm-standardx-selects-here-east-in-stratford-for-new-hq",
+      "source": "Property Week"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Clearbell and Deva have signed new lettings and renewals on 64,000 sq ft across their industrial estates.",
+      "text": "Clearbell and Deva have signed new lettings and renewals on 64,000 sq ft across their industrial estates.",
+      "url": "https://www.propertyweek.com/news/clearbell-and-deva-announce-raft-of-leasing-deals",
+      "source": "Property Week"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "BBC's Briefing Room has David Aaronovitch on what's wrong with the UK's rental sector. Worth a listen on the commute if you've got a spare half hour.",
+      "text": "BBC's Briefing Room has David Aaronovitch on what's wrong with the UK's rental sector. Worth a listen on the commute if you've got a spare half hour.",
+      "url": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    }
+  ],
+  "problems": [],
+  "words": 606
+}

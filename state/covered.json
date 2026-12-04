@@ -1,55 +1,5 @@
 [
   {
-    "headline": "Ground rents capped at \u00a3250 as leasehold bill enters Parliament",
-    "url": "https://www.theguardian.com/society/2026/nov/18/leaseholders-in-england-and-wales-to-have-ground-rent-capped-in-2028",
-    "date": "2026-11-19"
-  },
-  {
-    "headline": "Leasehold bill also ends most new leasehold flats",
-    "url": "https://www.theguardian.com/society/2026/nov/18/leaseholders-in-england-and-wales-to-have-ground-rent-capped-in-2028",
-    "date": "2026-11-19"
-  },
-  {
-    "headline": "Letting agencies still getting Renters\u2019 Rights Act basics wrong online",
-    "url": "https://thenegotiator.co.uk/news/regulation-law-news/letting-agencies-fail-to-update-online-information-after-renters-rights-act/?utm_source=rss&utm_medium=rss&utm_campaign=letting-agencies-fail-to-update-online-information-after-renters-rights-act",
-    "date": "2026-11-19"
-  },
-  {
-    "headline": "Government pressed to fix EPC 2030 deadline",
-    "url": "https://thenegotiator.co.uk/news/regulation-law-news/government-challenged-to-make-changes-ahead-of-epc-deadline/?utm_source=rss&utm_medium=rss&utm_campaign=government-challenged-to-make-changes-ahead-of-epc-deadline",
-    "date": "2026-11-19"
-  },
-  {
-    "headline": "Inflation at a 12-month high, and buyers are about to get twitchy",
-    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/blow-for-housing-market-as-inflation-hits-12-month-high/?utm_source=rss&utm_medium=rss&utm_campaign=blow-for-housing-market-as-inflation-hits-12-month-high",
-    "date": "2026-11-19"
-  },
-  {
-    "headline": "House price growth flatlines in September",
-    "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/house-price-growth-stalled-in-september/?utm_source=rss&utm_medium=rss&utm_campaign=house-price-growth-stalled-in-september",
-    "date": "2026-11-19"
-  },
-  {
-    "headline": "Rightmove wants agents to have a say, which is a sensible move",
-    "url": "https://thenegotiator.co.uk/news/marketing-news/rightmove-launches-agent-pulse-to-help-agents-share-views-on-industry-developments/?utm_source=rss&utm_medium=rss&utm_campaign=rightmove-launches-agent-pulse-to-help-agents-share-views-on-industry-developments",
-    "date": "2026-11-19"
-  },
-  {
-    "headline": "British Land cuts costs and jobs, with AI doing more of the heavy lifting",
-    "url": "https://www.propertyweek.com/news/british-land-confirms-organisational-restructure-as-earnings-rise",
-    "date": "2026-11-19"
-  },
-  {
-    "headline": "Property Industry EYE's headline promises an \u2018industry backlash\u2019 over leasehold reform, but the write-up only covers the campaigners' celebrations.",
-    "url": "https://propertyindustryeye.com/eye-newsflash-government-unveils-sweeping-leasehold-reforms-as-campaigners-celebrate-and-industry-backlash-erupts/",
-    "date": "2026-11-19"
-  },
-  {
-    "headline": "Workspace Group's losses have widened to \u00a3121.2m, driven by a 6.6% fall in portfolio value, though it says its turnaround is progressing.",
-    "url": "https://www.propertyweek.com/news/677051",
-    "date": "2026-11-19"
-  },
-  {
     "headline": "Yopa boss quits BestAgent advisory board after listings row",
     "url": "https://thenegotiator.co.uk/news/agencies-people-news/breaking-yopa-ceo-resigns-from-bestagent-advisory-board/?utm_source=rss&utm_medium=rss&utm_campaign=breaking-yopa-ceo-resigns-from-bestagent-advisory-board",
     "date": "2026-11-20"
@@ -313,5 +263,55 @@
     "headline": "Bruntwood SciTech has dropped its \u00a3200m White City life science plans, citing London development conditions that left the project unviable.",
     "url": "https://www.propertyweek.com/news/bruntwood-scitech-drops-200m-white-city-life-science-plans",
     "date": "2026-12-03"
+  },
+  {
+    "headline": "Big six housebuilders are a long way short of Labour's 1.5 million homes",
+    "url": "https://www.propertyweek.com/news/emabrgo-uks-biggest-housebuilders-need-to-increase-output-by-94-to-meet-labours-housing-target",
+    "date": "2026-12-04"
+  },
+  {
+    "headline": "BestAgent hits back at Ed Mead, but the questions are still open",
+    "url": "https://propertyindustryeye.com/eye-newsflash-bestagent-hits-back-at-ed-mead-but-key-questions-remain-unanswered/",
+    "date": "2026-12-04"
+  },
+  {
+    "headline": "NATS spends \u00a311m on Solent offices",
+    "url": "https://www.propertyweek.com/news/nats-in-11m-swoop-for-offices-at-solent-business-park",
+    "date": "2026-12-04"
+  },
+  {
+    "headline": "Microsoft confirms 2028 move from Paddington to King's Cross",
+    "url": "https://www.propertyweek.com/news/microsoft-confirms-2028-move-from-paddington-to-kings-cross",
+    "date": "2026-12-04"
+  },
+  {
+    "headline": "Watkin Jones gets consent for 336 co-living homes in Brighton",
+    "url": "https://www.propertyweek.com/news/watkin-jones-wins-planning-for-336-co-living-units-in-brighton",
+    "date": "2026-12-04"
+  },
+  {
+    "headline": "BTG Eddisons buys its way into Ireland",
+    "url": "https://www.propertyweek.com/news/btgs-real-estate-advisory-business-steps-into-ireland-with-double-acquisition",
+    "date": "2026-12-04"
+  },
+  {
+    "headline": "Guardian's Aditya Chakrabortty says a \"silent crash\" is hitting the housing market and will get louder next year. It's a column, so it's his take, but it's a sharp one.",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder",
+    "date": "2026-12-04"
+  },
+  {
+    "headline": "StandardX is taking 52,000 sq ft at Here East in Stratford, part of a wave of deep tech firms wanting high-power R&D space.",
+    "url": "https://www.propertyweek.com/news/deep-tech-firm-standardx-selects-here-east-in-stratford-for-new-hq",
+    "date": "2026-12-04"
+  },
+  {
+    "headline": "Clearbell and Deva have signed new lettings and renewals on 64,000 sq ft across their industrial estates.",
+    "url": "https://www.propertyweek.com/news/clearbell-and-deva-announce-raft-of-leasing-deals",
+    "date": "2026-12-04"
+  },
+  {
+    "headline": "BBC's Briefing Room has David Aaronovitch on what's wrong with the UK's rental sector. Worth a listen on the commute if you've got a spare half hour.",
+    "url": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-04"
   }
 ]
