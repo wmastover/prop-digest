@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-07",
+  "subject": "[Prop Digest] Landlord tax rise, and HMRC is watching",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 5,
+  "test": false,
+  "opener": "Monday, and the Negotiator's feed is light on fresh news, so today's digest is short on new facts and heavy on what they mean. The story to read is the tax one. Coffee's strong, and the mood is grumpy.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Hazel MacIver of Propertymark warns that a 6% rise in Income Tax on rent will hit the supply of rental homes. The point she's making is simple: if landlords take a bigger slice of their rent to the taxman, some of them will decide it's not worth staying in the game. Her trade body is condemning the move, and the headline says as much. **Why it matters:** fewer landlords means fewer rental homes, and that means more tenants fighting over what's left. My take: the trade bodies are shouting, but the Treasury tends to hear that as lobbying, so watch whether any of this gets traction.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/property-industry-leaders-condemn-landlord-tax-hikes/?utm_source=rss&utm_medium=rss&utm_campaign=property-industry-leaders-condemn-landlord-tax-hikes",
+      "source": "The Negotiator",
+      "headline": "Propertymark says a 6% rise in Income Tax on rent will shrink supply"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "BDO's Dawn Register says HMRC will have even more ways to track down landlords who fail to declare their rental income. If you've been quietly keeping rent off the return, this is the sort of change that makes the taxman's job a lot easier. **Why it matters:** if you're a landlord, your tax affairs are about to become much more visible, so get your declarations in order now rather than hoping nobody notices.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/new-landlord-database-could-become-powerful-tool-for-hmrc-warning/?utm_source=rss&utm_medium=rss&utm_campaign=new-landlord-database-could-become-powerful-tool-for-hmrc-warning",
+      "source": "The Negotiator",
+      "headline": "New landlord database could become powerful tool for HMRC"
+    },
+    {
+      "section": "The numbers",
+      "text": "Nick Huntley of TwentyEA tells The Negotiator there's little sign the landlord withdrawal is slowing down. The headline suggests this now shows up in Government figures too, though the summary doesn't give us the numbers, so we'll take the headline at its word. **Why it matters:** if landlords keep leaving, rents stay under pressure and the supply problem gets worse, not better. Keep an eye on the next official release for the detail.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/evidence-of-landlord-exodus-extends-to-government-figures/?utm_source=rss&utm_medium=rss&utm_campaign=evidence-of-landlord-exodus-extends-to-government-figures",
+      "source": "The Negotiator",
+      "headline": "Landlord exodus shows no sign of slowing, says TwentyEA"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "LRG held a car handover last week as the agency switched its fleet to electric vehicles, with Toyota involved in the event. It's a small, visible move rather than a strategic shift. **Why it matters:** it's a tidy bit of PR for LRG, and a sign that big agencies are looking hard at their running costs. Don't expect it to change how anyone buys or sells a house, but a branch full of EVs does make a nice photo.",
+      "url": "https://thenegotiator.co.uk/news/agencies-people-news/lrg-replaces-car-fleet-with-electric-vehicles/?utm_source=rss&utm_medium=rss&utm_campaign=lrg-replaces-car-fleet-with-electric-vehicles",
+      "source": "The Negotiator",
+      "headline": "LRG swaps its car fleet for electric vehicles"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "Foxtons' Chief Executive writes in a guest blog about why the company has decided to expand into Britain's second city. It's his own explanation, so it's his pitch rather than independent reporting, and he's clearly keen to make the case. **Why it matters:** a London-born agency pushing into Birmingham is a real signal of where the big agencies think the growth is, and it'll be worth watching whether local competitors feel the heat.",
+      "url": "https://thenegotiator.co.uk/guest-blog/foxtons-boss-why-were-backing-brum-and-leveraging-local-talent/?utm_source=rss&utm_medium=rss&utm_campaign=foxtons-boss-why-were-backing-brum-and-leveraging-local-talent",
+      "source": "The Negotiator",
+      "headline": "Foxtons is heading to Birmingham, and its boss explains why"
+    }
+  ],
+  "problems": [],
+  "words": 512
+}
