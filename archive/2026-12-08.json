@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-08",
+  "subject": "[Prop Digest] Prices twitch up, but nobody's popping the bubbly",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 19,
+  "test": false,
+  "opener": "Tuesday, and the feeds are finally busy. Prices ticked up, the first-time buyer scheme is getting a kicking, and Rightmove is already warning about Boxing Day. Kettle on.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Lloyds says the average UK property price rose 0.2% in November, the first rise since June after four months of falls. The average now sits at £297,055, though prices are still lower than a year ago. Lloyds' Andrew Assam says the market remains subdued. **Why it matters:** a 0.2% bump is a rounding error, and buyers are still squeezed by mortgage costs. Don't call it a turn until the next few months back it up.",
+      "url": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
+      "source": "Guardian Property",
+      "headline": "House prices rise for the first time in five months, but don't pop the bubbly"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "The Resolution Foundation says most people set to benefit from Andy Burnham's Your First Home scheme can already get on the ladder. It could also push buyers towards pricier new-builds. **Why it matters:** if the scheme only helps people who were already close, it's a headline policy with a small footprint.",
+      "url": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation",
+      "source": "Guardian Property",
+      "headline": "Your First Home scheme labelled 'inherently limited'"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "The Telegraph reports that Help to Buy has left a shortfall in London as flat values have dropped. **Why it matters:** this is what happens when schemes lock in prices and then the market moves. Expect it to come up in every future housing debate.",
+      "url": "https://thenegotiator.co.uk/news/land-new-homes/taxpayers-face-35million-bill-for-help-to-buy/?utm_source=rss&utm_medium=rss&utm_campaign=taxpayers-face-35million-bill-for-help-to-buy",
+      "source": "The Negotiator",
+      "headline": "Taxpayers 'face £35million bill' for Help to Buy"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Leaseholders are demanding mandatory licensing for managing agents, tougher sanctions and more service charge transparency. **Why it matters:** licensing would change who's allowed to run blocks, and agents who rely on opacity would have a rough year.",
+      "url": "https://propertyindustryeye.com/leasehold-reform-pressure-mounts-to-regulate-managing-agents/",
+      "source": "Property Industry EYE",
+      "headline": "Leaseholders want managing agents regulated, and they want it now"
+    },
+    {
+      "section": "The numbers",
+      "text": "Prime London sellers are slashing asking prices while rents keep rising. Knight Frank's Stuart Bailey says sellers of prime London homes are becoming more realistic, with sellers above £5m accepting 84% of asking price. **Why it matters:** the wealthy have stopped pretending, a sign the top end is cooling. Renters are getting no such break.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/sellers-above-5m-accept-84-of-asking-price/?utm_source=rss&utm_medium=rss&utm_campaign=sellers-above-5m-accept-84-of-asking-price",
+      "source": "The Negotiator",
+      "headline": "Prime London sellers are finally cutting, and rents keep climbing"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "Rightmove predicts potentially record Boxing Day price reductions as sellers face weaker buyer demand and more competition. **Why it matters:** it's a useful read on where sellers are heading into the new year. If the cuts land, expect the portal to frame them as proof of a healthy market.",
+      "url": "https://propertyindustryeye.com/rightmoves-boxing-day-bounce-record-price-cuts-or-a-sign-of-market-weakness/",
+      "source": "Property Industry EYE",
+      "headline": "Rightmove sees possible record Boxing Day price cuts"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "An estate agent has billed Charlie Lamdin of BestAgent for using his property images, turning the tables in a row that's been running for weeks. **Why it matters:** if agents start charging for their photos, the listing model gets messier. Good theatre, and a real question about who owns the pictures.",
+      "url": "https://propertyindustryeye.com/estate-agent-bills-bestagent-for-using-his-property-images/",
+      "source": "Property Industry EYE",
+      "headline": "Estate agent sends BestAgent an invoice for his property images"
+    },
+    {
+      "section": "Who said what",
+      "text": "Shawbrook's Louise Apollonio says homebuyers not in permanent employment are being forced to reconsider their loan applications. **Why it matters:** if you're self-employed and planning a purchase, the lender door is still narrow.",
+      "url": "https://thenegotiator.co.uk/news/products-services-news/self-employed-still-struggle-to-secure-mortgage/?utm_source=rss&utm_medium=rss&utm_campaign=self-employed-still-struggle-to-secure-mortgage",
+      "source": "The Negotiator",
+      "headline": "Self-employed buyers still struggling to get a mortgage"
+    },
+    {
+      "section": "Challengers",
+      "text": "Landlord Checkmate has launched ahead of the new landlord register in England, offering certificate storage, compliance tracking and expiry reminders. **Why it matters:** with the register coming, compliance tools are about to become a must-have.",
+      "url": "https://propertyindustryeye.com/new-landlord-compliance-app-launches-ahead-of-rental-property-register/",
+      "source": "Property Industry EYE",
+      "headline": "New landlord compliance app launches ahead of the register"
+    },
+    {
+      "section": "Challengers",
+      "text": "LandSale says demand for smaller rural plots is rising, with agents reporting more interest. **Why it matters:** niche portals grow when the big ones leave gaps.",
+      "url": "https://thenegotiator.co.uk/news/marketing-news/rural-property-portal-adds-thousands-more-properties-after-policy-change/?utm_source=rss&utm_medium=rss&utm_campaign=rural-property-portal-adds-thousands-more-properties-after-policy-change",
+      "source": "The Negotiator",
+      "headline": "Rural portal adds thousands of properties after policy change"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "LSL has spent £324,000 buying back 130,000 of its own shares.",
+      "text": "LSL has spent £324,000 buying back 130,000 of its own shares.",
+      "url": "https://propertyindustryeye.com/lsl-spends-324000-buying-back-its-own-shares/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Palmer & Partners marks seven years of giving, with its 500 Club donating over £85,000 to local causes.",
+      "text": "Palmer & Partners marks seven years of giving, with its 500 Club donating over £85,000 to local causes.",
+      "url": "https://propertyindustryeye.com/the-gift-that-keeps-on-giving-estate-agency-marks-milestone-with-christmas-video/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Street Group's Heather and Tom Staff are North Region winners of the EY Entrepreneur of the Year award.",
+      "text": "Street Group's Heather and Tom Staff are North Region winners of the EY Entrepreneur of the Year award.",
+      "url": "https://thenegotiator.co.uk/news/agencies-people-news/street-group-founders-win-ey-entrepreneur-of-the-year-award/?utm_source=rss&utm_medium=rss&utm_campaign=street-group-founders-win-ey-entrepreneur-of-the-year-award",
+      "source": "The Negotiator"
+    }
+  ],
+  "problems": [],
+  "words": 695
+}
