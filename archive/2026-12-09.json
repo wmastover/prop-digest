@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-09",
+  "subject": "[Prop Digest] Government blinks on landlord privacy",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 26,
+  "test": false,
+  "opener": "Wednesday, and the big news is a government U-turn that landlords will actually like. Coffee first, then the rest.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "The government has given ground to landlords on how their private details are handled. The NRLA's Chris Norris welcomes the move but says legal action could still go ahead unless the government gives further assurances. The summary doesn't spell out exactly what was conceded, so check the full piece before you repeat it. **Why it matters:** this is a rare case of the NRLA getting a result by pushing, which will encourage it to keep threatening court. Watch whether the assurances actually arrive, because the NRLA has already put a deadline on the rental database.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/government-concedes-to-landlord-demands-on-private-details/?utm_source=rss&utm_medium=rss&utm_campaign=government-concedes-to-landlord-demands-on-private-details",
+      "source": "The Negotiator",
+      "headline": "Government concedes to landlord demands on private details"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Most landlords expect their agent to make sure they comply with licensing rules, according to The Letting Partnership's Chris Mason. **Why it matters:** if landlords think the agent has it covered, agents are picking up liability they may not be paid for. Agents should check their management terms now, not after an inspection.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/property-owners-unaware-of-licensing-schemes/?utm_source=rss&utm_medium=rss&utm_campaign=property-owners-unaware-of-licensing-schemes",
+      "source": "The Negotiator",
+      "headline": "Two out of five landlords are unaware of licensing schemes"
+    },
+    {
+      "section": "The numbers",
+      "text": "Twenty7tec data shows 1.6 million remortgage searches in November. That's up 11% on a year ago but down 11% on October. The headline quotes a 32% rise, which the data summary doesn't back up, so treat the 11% figure as the one to use. **Why it matters:** remortgaging is what existing owners do when they can't move, and the number is a useful read on how many are staying put.",
+      "url": "https://thenegotiator.co.uk/news/products-services-news/remortgage-searches-up-32-as-first-time-buyers-retreat/?utm_source=rss&utm_medium=rss&utm_campaign=remortgage-searches-up-32-as-first-time-buyers-retreat",
+      "source": "The Negotiator",
+      "headline": "Remortgage searches up 11% on last year, down 11% on October"
+    },
+    {
+      "section": "The numbers",
+      "text": "Bank of England figures show overall mortgage lending slipped, while more high-value loans were approved. Propertymark's Nathan Emerson reads that as lenders staying flexible. **Why it matters:** a dip in volume with a rise at the top end suggests the affluent buyers are still borrowing while everyone else waits.",
+      "url": "https://thenegotiator.co.uk/news/products-services-news/mortgage-lending-dips-but-more-high-value-loans-are-being-advanced/?utm_source=rss&utm_medium=rss&utm_campaign=mortgage-lending-dips-but-more-high-value-loans-are-being-advanced",
+      "source": "The Negotiator",
+      "headline": "Mortgage lending dips, but more high-value loans go through"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "Yopa has narrowed its losses by 39% but hasn't reached profit yet. **Why it matters:** a 39% cut is progress, but the business model still isn't paying its way. Next question is whether the cuts have come from growth or from pulling back.",
+      "url": "https://propertyindustryeye.com/yopa-cuts-losses-by-39-but-remains-in-the-red/",
+      "source": "Property Industry EYE",
+      "headline": "Yopa cuts losses by 39% but is still in the red"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "An estate agency group has bought two businesses adding 600 rental properties, taking its total to 20 acquisitions in seven years. **Why it matters:** consolidation keeps rolling, and the lettings books are the prize. Whoever ends up owning the most rentals controls the most landlord relationships.",
+      "url": "https://propertyindustryeye.com/estate-agency-group-completes-double-deal-as-acquisition-tally-hits-20/",
+      "source": "Property Industry EYE",
+      "headline": "Agency group makes two more acquisitions, 20 deals in seven years"
+    },
+    {
+      "section": "Who said what",
+      "text": "The chair of Jackson-Stops says the last few months of this year have been tough and next year is unlikely to improve. He also says the £2m-plus sales market remains strong. **Why it matters:** a top-end agency saying the top end is holding up while everyone else struggles is the story in one sentence.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/2027-to-be-bumpy-ride-for-sales-warns-leading-estate-agency/?utm_source=rss&utm_medium=rss&utm_campaign=2027-to-be-bumpy-ride-for-sales-warns-leading-estate-agency",
+      "source": "The Negotiator",
+      "headline": "Jackson-Stops chair says 2027 will be a bumpy ride"
+    },
+    {
+      "section": "Challengers",
+      "text": "Property Industry EYE reports that BestAgent has been urged to rethink its approach, with the warning that picking fights with estate agents makes little commercial sense. **Why it matters:** BestAgent needs agents to list with it, so this is more than a PR problem.",
+      "url": "https://propertyindustryeye.com/stop-contributing-to-the-crisis-bestagent-founder-urged-to-rethink-strategy/",
+      "source": "Property Industry EYE",
+      "headline": "BestAgent told to stop antagonising agents"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Almost half the homes would be affordable, with a community park, play areas, allotments and an orchard also included. Worth noting if you sell land or local homes in that area.",
+      "url": "https://www.propertyweek.com/news/richborough-lodges-plans-for-1200-home-warwickshire-scheme",
+      "source": "Property Week",
+      "headline": "Richborough lodges plans for 1,200 homes in Warwickshire"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "A father-and-son team has bought two estate agency businesses.",
+      "text": "A father-and-son team has bought two estate agency businesses.",
+      "url": "https://propertyindustryeye.com/father-and-son-estate-agency-team-expands-with-double-acquisition/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "First-time buyers are leaning on smaller deposits as mortgage costs climb.",
+      "text": "First-time buyers are leaning on smaller deposits as mortgage costs climb.",
+      "url": "https://propertyindustryeye.com/first-time-buyers-turn-to-low-deposit-mortgages-despite-soaring-borrowing-costs/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "The Exchange, a new conference on practical AI for independent agents, runs in April 2027.",
+      "text": "The Exchange, a new conference on practical AI for independent agents, runs in April 2027.",
+      "url": "https://propertyindustryeye.com/new-ai-conference-targets-independent-estate-agency-owners/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Trevor Abrahmsohn argues the doom narrative is overdone, pointing to almost £160m of prime north London deals over six months. Take it with a pinch of salt, since he's selling the stuff.",
+      "text": "Trevor Abrahmsohn argues the doom narrative is overdone, pointing to almost £160m of prime north London deals over six months. Take it with a pinch of salt, since he's selling the stuff.",
+      "url": "https://propertyindustryeye.com/if-a-swallow-doesnt-make-a-summer-what-does-a-flock-of-20-represent/",
+      "source": "Property Industry EYE"
+    }
+  ],
+  "problems": [],
+  "words": 744
+}
