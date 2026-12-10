@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-10",
+  "subject": "[Prop Digest] Berkeley's London prices slide almost £100k",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 28,
+  "test": false,
+  "opener": "Thursday, and the big news is a housebuilder admitting the London market is going the wrong way. Less cheerful than Wednesday's U-turn. Tea, then the detail.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Berkeley's average selling price in London and the south-east was £473,000 in the six months to 31 October, down from £570,000 a year earlier. Exec chair Rob Perrins says conditions \"have weakened further since the summer, with higher interest rates and increasing taxation weighing on customer sentiment and decision-making\". **Why it matters:** this is one of the biggest London builders, and it's cutting its prices by roughly a sixth to keep sales moving. My take: if new-build buyers are getting that kind of deal, resale sellers in the same postcodes should expect a harder conversation with their agent.",
+      "url": "https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps",
+      "source": "Guardian Property",
+      "headline": "Berkeley's London prices fall almost £100k, and profits drop 30%"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Redbridge Council has fined a landlord more than £8,000 for renting out an unsuitable outbuilding. The council says the case shows it is committed to protecting tenants from rogue landlords.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/landlord-fined-more-than-8000-for-renting-out-unsuitable-outbuilding/?utm_source=rss&utm_medium=rss&utm_campaign=landlord-fined-more-than-8000-for-renting-out-unsuitable-outbuilding",
+      "source": "The Negotiator",
+      "headline": "Landlord fined over £8,000 for an unsuitable outbuilding"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "James Poyser, chief executive of Provestor, warns that landlords are still confused about the Making Tax Digital changes. Over half of those affected have failed to file the required updates. **Why it matters:** confusion now, penalties later, so landlords who've been ignoring this should stop hoping it goes away.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/more-than-half-making-tax-digital-taxpayers-have-failed-to-file-updates/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-half-making-tax-digital-taxpayers-have-failed-to-file-updates",
+      "source": "The Negotiator",
+      "headline": "More than half of Making Tax Digital landlords haven't filed updates"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "The Commons has been told graduates must earn close to £64,000 before their debt starts to fall. That leaves millions unable to save a deposit or qualify for a mortgage.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/graduates-locked-out-of-buying-homes-mp-tells-commons/?utm_source=rss&utm_medium=rss&utm_campaign=graduates-locked-out-of-buying-homes-mp-tells-commons",
+      "source": "The Negotiator",
+      "headline": "Graduates locked out of buying, MP tells the Commons"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "The Land Registry says calls about uncertainty over boundary lines on property deeds are up 40%. Boundary disputes are a slow-burn headache for sellers and buyers, so expect more of these to surface in searches.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/land-registry-forced-to-answer-more-boundary-dispute-queries/?utm_source=rss&utm_medium=rss&utm_campaign=land-registry-forced-to-answer-more-boundary-dispute-queries",
+      "source": "The Negotiator",
+      "headline": "Land Registry sees a 40% jump in boundary queries"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Angela Rayner says Labour is \"turning the tide on the acute housing crisis we inherited\", with more affordable homes built in the past year than at any point in the last 30 years. It's a government claim, so check the numbers before repeating them at the pub.",
+      "url": "https://www.propertyweek.com/news/affordable-housing-delivery-rises-to-highest-level-in-30-years",
+      "source": "Property Week",
+      "headline": "Rayner says affordable housing delivery is at a 30-year high"
+    },
+    {
+      "section": "The numbers",
+      "text": "Price expectations in RICS's survey have hit their lowest point in three years. RICS's Tarrant Parsons says higher mortgage rates are already dampening fragile buyer confidence.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/house-price-hopes-hit-three-year-low-rics-warns/?utm_source=rss&utm_medium=rss&utm_campaign=house-price-hopes-hit-three-year-low-rics-warns",
+      "source": "The Negotiator",
+      "headline": "RICS house price hopes hit a three-year low"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "Zoopla's new AI Smart Leads tool is designed to help agents qualify buyers, generate viewings and spot potential new instructions. **Why it matters:** the portal is moving from showing homes to helping agents find sellers, which is a tidy way of selling more to the people paying it.",
+      "url": "https://propertyindustryeye.com/zoopla-launches-ai-smart-leads-to-help-estate-agents-win-instructions/",
+      "source": "Property Industry EYE",
+      "headline": "Zoopla launches AI Smart Leads for agents"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "More than a quarter of estate agents expect to work on Christmas Eve, and 68% say pressure to stay available outside normal hours is growing. eXp's research says many are working through the holidays to meet customer demand.",
+      "url": "https://propertyindustryeye.com/estate-agents-face-growing-pressure-to-work-over-christmas/",
+      "source": "Property Industry EYE",
+      "headline": "Agents feel the pressure to work over Christmas"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Strutt & Parker has hired former Rampton Baseley agent Olly Gerrish to strengthen its coverage across Battersea, Clapham and Wandsworth.",
+      "text": "Strutt & Parker has hired former Rampton Baseley agent Olly Gerrish to strengthen its coverage across Battersea, Clapham and Wandsworth.",
+      "url": "https://thenegotiator.co.uk/movers-and-shakers/strutt-parker-appoints-hyrbid-broker-in-south-west-london/?utm_source=rss&utm_medium=rss&utm_campaign=strutt-parker-appoints-hyrbid-broker-in-south-west-london",
+      "source": "The Negotiator"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Martin & Co franchisees John and Steve Frost have expanded their Essex and Suffolk portfolio to three offices.",
+      "text": "Martin & Co franchisees John and Steve Frost have expanded their Essex and Suffolk portfolio to three offices.",
+      "url": "https://thenegotiator.co.uk/news/martin-co-franchisees-complete-double-acquisition/?utm_source=rss&utm_medium=rss&utm_campaign=martin-co-franchisees-complete-double-acquisition",
+      "source": "The Negotiator"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Sibner has secured £25m from Downing to expand its residential development and bridging finance offering.",
+      "text": "Sibner has secured £25m from Downing to expand its residential development and bridging finance offering.",
+      "url": "https://www.propertyweek.com/news/sibner-secures-25m-to-support-residential-loan-offering",
+      "source": "Property Week"
+    }
+  ],
+  "problems": [],
+  "words": 630
+}
