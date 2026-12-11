@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "subject": "[Prop Digest] Nationwide's 2027 forecast: a modest 1%",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 8,
+  "test": false,
+  "opener": "Friday, and the big news is Nationwide's 2027 house price forecast: a 'modest' 1%. Lower your expectations, then grab a coffee. It's the last full week before Christmas, so nobody's expecting fireworks.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Nationwide expects average house prices to rise 1% next year, which its Robert Gardner calls a 'modest' gain after a tricky 2026. The building society reckons the early months will be subdued, with a 'gradual recovery' coming later on. Higher energy and mortgage costs are the reasons given for the weak start, because they're squeezing prospective buyers. **Why it matters:** if you're pricing houses or setting targets for next year, 'modest' is the word to plan around. Nobody's getting a boom, so don't promise one to a vendor who's already nervous.",
+      "url": "https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
+      "source": "Guardian Property",
+      "headline": "Nationwide says 2027 is a 1% year, and the first few months look grim"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Budgy's Alfie Higgins looked at the fee lists agents have published for landlord database registration. The most common charge among those agents is £720, and the top figure he found is £864. **Why it matters:** the register is coming, and somebody's going to pay for it. Landlords should check what their agent is charging before the bill lands, because agents who don't publish their fees are the ones worth asking.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/letting-agents-charge-up-to-864-for-landlord-database-registration/?utm_source=rss&utm_medium=rss&utm_campaign=letting-agents-charge-up-to-864-for-landlord-database-registration",
+      "source": "The Negotiator",
+      "headline": "Landlord database registration could cost up to £864 through your agent"
+    },
+    {
+      "section": "The numbers",
+      "text": "Zoopla's Richard Donnell says: \"Rental inflation is picking up again as higher mortgage rates support rental demand.\" That means the average rent is forecast to top £1,400 a month in 2027. **Why it matters:** higher mortgage rates are pushing people into renting, which pushes rents up. Tenants are in for more pain, and landlords have a reason to feel a bit smug.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/average-rent-to-top-1400-a-month-next-year-says-zoopla/?utm_source=rss&utm_medium=rss&utm_campaign=average-rent-to-top-1400-a-month-next-year-says-zoopla",
+      "source": "The Negotiator",
+      "headline": "Zoopla says rents heading above £1,400 a month next year"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "LRG's research shows almost half of vendors would accept a lower offer from a buyer with no chain. It also shows how much sellers lean on agents to get those lower offers over the line. **Why it matters:** a chain-free buyer is a bargaining chip, and agents are the ones who have to play it. Expect more agents to pitch chain-free status as a selling point.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/almost-half-of-vendors-would-take-less-from-a-chain-free-buyer/?utm_source=rss&utm_medium=rss&utm_campaign=almost-half-of-vendors-would-take-less-from-a-chain-free-buyer",
+      "source": "The Negotiator",
+      "headline": "Nearly half of sellers would take less from a chain-free buyer"
+    },
+    {
+      "section": "Who said what",
+      "text": "Nick Leeming, chairman of Jackson-Stops, says the demand is there to be released, but borrowing costs remain high. He's tipping downsizing and realistic pricing as the key trends for next year. **Why it matters:** if buyers can't borrow cheaply, sellers who want to move have to price sensibly, and that's the advice he's giving.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/downsizing-and-realistic-pricing-named-as-key-trends-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=downsizing-and-realistic-pricing-named-as-key-trends-for-2027",
+      "source": "The Negotiator",
+      "headline": "Jackson-Stops says downsizing and realistic pricing will define 2027"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Almost all letting agents say they're frustrated by the admin they face every day, according to new research. Your evenings are safe, apparently.",
+      "text": "Almost all letting agents say they're frustrated by the admin they face every day, according to new research. Your evenings are safe, apparently.",
+      "url": "https://thenegotiator.co.uk/news/agencies-people-news/letting-agents-buried-under-paperwork-mountain/?utm_source=rss&utm_medium=rss&utm_campaign=letting-agents-buried-under-paperwork-mountain",
+      "source": "The Negotiator"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Royal Mail must currently deliver letters six days a week under its Universal Service Obligation, and the regulator says that rule may need to change. Not housing, but it's a reminder that the post still matters for property paperwork.",
+      "text": "Royal Mail must currently deliver letters six days a week under its Universal Service Obligation, and the regulator says that rule may need to change. Not housing, but it's a reminder that the post still matters for property paperwork.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    }
+  ],
+  "problems": [],
+  "words": 575
+}
