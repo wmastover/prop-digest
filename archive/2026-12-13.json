@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-13",
+  "subject": "[Prop Digest] Pythons, pet rights and a quiet Sunday",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 4,
+  "test": false,
+  "opener": "Sunday, and the feed is thin. No new sales, price or rent data overnight, so today is about tenants asking for exotic pets, a mortgage column and a Lego owner buying into a theme park giant. Coffee first, then the detail.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Demand for pet-friendly rentals is rising since the Renters' Rights Act took effect on 1 May. The Act includes strengthened rights for tenants to request a pet, and landlords are now fielding unusual requests, from geckos and African land snails to axolotls and pythons. The Act aims to give England's 11 million private tenants a better deal overall, and the pet right is one of its clearest changes for day-to-day living. **Why it matters:** the stronger right to ask means landlords will get these requests more often, so they'll need a clear policy on which animals they'll consider and which they won't.",
+      "url": "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
+      "source": "Guardian Property",
+      "headline": "Tenants are asking for pythons, and the new rules give them a stronger hand"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Inman's Guardian column argues Britain has a gambling problem, and it's showing up in mortgages. Borrowers are trying to time the next move in rates, leaning on price comparison websites and artificial intelligence to pick deals that depend on future market moves. He says only joint action from the government and the Bank of England can ease the squeeze on people with variable-rate finance. **Why it matters:** it's his take rather than a fact, but it's a sharp reminder that a lot of borrowers are relying on guesswork when they should be planning for rates going the wrong way.",
+      "url": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+      "source": "Guardian Property",
+      "headline": "Variable-rate borrowers are gambling, says Phillip Inman"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own. It's a corporate deal rather than a property one, so it's here for completeness. **Why it matters:** not much for housing, but it's a reminder that big money is moving around leisure assets too.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "headline": "Lego owner set to take over theme park giant Merlin"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "The Negotiator's Kate Faulkner asks the obvious question: with buyer demand weakening, should sellers cut their asking price or take the house off the market? Her column is worth a read if you've got a stubborn vendor on your books, because the answer depends on how keen the seller really is to move.",
+      "text": "The Negotiator's Kate Faulkner asks the obvious question: with buyer demand weakening, should sellers cut their asking price or take the house off the market? Her column is worth a read if you've got a stubborn vendor on your books, because the answer depends on how keen the seller really is to move.",
+      "url": "https://thenegotiator.co.uk/columns/kate-faulkner/stick-or-twist-property-sellers-face-pricing-dilemma/?utm_source=rss&utm_medium=rss&utm_campaign=stick-or-twist-property-sellers-face-pricing-dilemma",
+      "source": "The Negotiator"
+    }
+  ],
+  "problems": [
+    "is 453 words; it must be 500 to 800"
+  ],
+  "words": 453
+}
