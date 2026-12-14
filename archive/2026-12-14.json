@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-14",
+  "subject": "[Prop Digest] Asking prices have their worst December since 2012",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 14,
+  "test": false,
+  "opener": "Monday, and the big news is that sellers are cutting prices hard just before Christmas. There's also an LRG move on Dexters and a Bank rate decision due this week. Coffee first, then the detail.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Rightmove's House Price Index shows average new seller asking prices fell 2.9% this month to £353,791 compared with November, the biggest monthly fall since 2012. Rightmove now reckons UK house prices could drop by 1% in 2027, as buyer demand weakens and the slowdown deepens. **Why it matters:** this is a portal telling you the market is softening, and sellers are working harder to attract buyers over the festive period. If you have a vendor who's dug in on price, this is the conversation to have now.",
+      "url": "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
+      "source": "Guardian Property",
+      "headline": "Asking prices take biggest monthly hit since 2012, and Rightmove says 2027 gets worse"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Experts reckon interest rates could go up at this week's Bank of England decision, with inflation still running high. **Why it matters:** a rise would hit anyone with a variable rate or a remortgage coming up, and it lands on a market that's already losing steam.",
+      "url": "https://thenegotiator.co.uk/news/associations-bodies-news/bank-set-to-announce-latest-rate-decision-this-week/?utm_source=rss&utm_medium=rss&utm_campaign=bank-set-to-announce-latest-rate-decision-this-week",
+      "source": "The Negotiator",
+      "headline": "Bank set to decide on rates this week, with a rise on the cards"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "An agent gave conflicting information about leasehold service charges to a first-time buyer, and failed to check it. The Ombudsman recommended compensation of £300. **Why it matters:** if you're quoting service charges, verify them or you'll be paying for it.",
+      "url": "https://thenegotiator.co.uk/columns/redress/the-ombudsman-files-service-charge-misinformation-costs-agent-300/?utm_source=rss&utm_medium=rss&utm_campaign=the-ombudsman-files-service-charge-misinformation-costs-agent-300",
+      "source": "The Negotiator",
+      "headline": "Ombudsman says agent's service charge mix-up costs £300"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Pegasus Insight's Bethan Cooke says the figures show how big the energy upgrade job is for landlords. The article is short on detail, so read the source for the exact numbers.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/more-than-half-of-landlords-have-homes-below-epc-c/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-half-of-landlords-have-homes-below-epc-c",
+      "source": "The Negotiator",
+      "headline": "More than half of landlords have homes below EPC C"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "HMRC says valuation experience isn't essential for the £174,000 job of delivering the Mansion Tax. **Why it matters:** if valuation skills aren't required, questions about how accurate the valuations will be are going to get louder.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/mansion-tax-valuation-job-doomed-to-fall-short/?utm_source=rss&utm_medium=rss&utm_campaign=mansion-tax-valuation-job-doomed-to-fall-short",
+      "source": "The Negotiator",
+      "headline": "Mansion Tax valuer job 'doomed to fall short', says HMRC"
+    },
+    {
+      "section": "The numbers",
+      "text": "The Bank of England's agents network reports softening demand for both existing and new build homes. **Why it matters:** it's the same message as Rightmove, just from a different set of eyes, which makes it harder to dismiss as one portal's spin.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/property-market-demand-weakens-further-bank-warns/?utm_source=rss&utm_medium=rss&utm_campaign=property-market-demand-weakens-further-bank-warns",
+      "source": "The Negotiator",
+      "headline": "Bank's agents say buyer demand is weakening further"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "LRG is pursuing a potential £500m takeover of Dexters. The deal could create an estate agency giant employing more than 5,000 people. **Why it matters:** if it goes through, LRG becomes an even bigger force in sales, and every rival with a London or south-east branch will be watching nervously.",
+      "url": "https://propertyindustryeye.com/estate-agency-mega-merger-on-cards-as-lrg-500m-dexters-takeover/",
+      "source": "Property Industry EYE",
+      "headline": "LRG eyes £500m Dexters takeover, a potential mega-merger"
+    },
+    {
+      "section": "Who said what",
+      "text": "Ben Beadle, chief executive of the NRLA, says Government data challenges the assumption that tenants are unhappy with their landlords. Tenant satisfaction is rising despite landlord pressures, he argues.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/tenant-satisfaction-is-on-the-rise-despite-landlord-pressures/?utm_source=rss&utm_medium=rss&utm_campaign=tenant-satisfaction-is-on-the-rise-despite-landlord-pressures",
+      "source": "The Negotiator",
+      "headline": "NRLA says tenants are happier than the narrative suggests"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Ian Bradbury is retiring from Dacre, Son & Hartley in Keighley after 44 years and around 10,000 sales.",
+      "text": "Ian Bradbury is retiring from Dacre, Son & Hartley in Keighley after 44 years and around 10,000 sales.",
+      "url": "https://thenegotiator.co.uk/news/agencies-people-news/estate-agent-retires-after-44-years-at-same-firm/?utm_source=rss&utm_medium=rss&utm_campaign=estate-agent-retires-after-44-years-at-same-firm",
+      "source": "The Negotiator"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Agents are warning sellers that overpriced homes risk being left behind in a price-sensitive market.",
+      "text": "Agents are warning sellers that overpriced homes risk being left behind in a price-sensitive market.",
+      "url": "https://propertyindustryeye.com/estate-agents-warn-sellers-against-overpricing-as-rightmove-forecasts-further-falls/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Kate Faulkner asks whether sellers should cut or come off the market. The answer depends on how keen the seller is to move.",
+      "text": "Kate Faulkner asks whether sellers should cut or come off the market. The answer depends on how keen the seller is to move.",
+      "url": "https://propertyindustryeye.com/comings-goings-495/",
+      "source": "Property Industry EYE"
+    }
+  ],
+  "problems": [],
+  "words": 615
+}
