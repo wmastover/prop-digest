@@ -10,3 +10,5 @@ rss:
     filter: true
   - name: Guardian Property
     url: https://www.theguardian.com/money/property/rss
+  - name: PAD Magazine
+    url: https://www.padmagazine.co.uk/feed/
