@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-15",
+  "subject": "[Prop Digest] Two in five tenancies never checked by a solicitor",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 28,
+  "test": false,
+  "opener": "Tuesday, and the feed is light on homes. Most of today's news is offices, sheds and hotels, so the residential bit is short and the big one is about tenancy paperwork. Coffee first, then the detail.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Lendlord's data, covering 5,235 UK landlords, shows 79% run rolling tenancies only. A separate survey found around 90% had never had their latest agreement reviewed by a solicitor. **Why it matters:** rolling tenancies are where the new rules bite hardest, and if the paperwork is dodgy, that's a compliance problem sitting in a drawer waiting to go off. Agents, get your template checked before a tenant's solicitor does it for you.",
+      "url": "https://www.padmagazine.co.uk/property/lendlord-data-shows-79-of-landlords-run-rolling-tenancies-only-as-solicitor-checks-remain-rare/",
+      "source": "PAD Magazine",
+      "headline": "Most landlords are on rolling tenancies, and most have never had a solicitor look at them"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Glenbrook has lodged plans for a Manchester scheme of apartments, maisonettes and four-bedroom townhouses, with at least 60% for social rent. **Why it matters:** that social rent share is the bit councils will care about most.",
+      "url": "https://www.propertyweek.com/news/glenbrook-submits-plans-for-298-affordable-manchester-homes",
+      "source": "Property Week",
+      "headline": "Glenbrook wants 298 affordable homes in Hulme"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "The partnership covers houses and apartments on seven sites across the South East, East of England and the Midlands. Once built, Lloyds Living Property Management will run them. **Why it matters:** a housebuilder and a build-to-rent operator splitting the job is a sign that the big players want guaranteed buyers at the end of the line.",
+      "url": "https://www.propertyweek.com/news/lloyds-living-and-bellway-partner-to-deliver-527-home-portfolio",
+      "source": "Property Week",
+      "headline": "Lloyds Living and Bellway team up on 527 homes"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "The two housing associations will combine in early 2027 as Octavia, housing 142,000 customers across the South. Big mergers like this are how the sector gets bigger without building anything new.",
+      "url": "https://www.propertyweek.com/news/curo-and-abri-agree-merger-to-create-73000-home-partnership",
+      "source": "Property Week",
+      "headline": "Curo and Abri merge into a 73,000-home partnership"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "The later-living company's chair, Iain Ferguson, steps down in March, and Crest Nicholson's chief executive Peter Lester is believed to be the frontrunner. The article is a report on belief, not a confirmed appointment, so treat it as a rumour for now.",
+      "url": "https://www.propertyweek.com/news/crest-nicholson-eyes-mccarthy-stones-lester-for-chair-role",
+      "source": "Property Week",
+      "headline": "Crest Nicholson eyes McCarthy & Stone's Lester as chair"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "From the Plan checked the project pages of 100 developers selling off-plan in 12 countries. None showed a walkthrough film for every layout. Useful if you're trying to sell a flat you've never seen in the flesh.",
+      "url": "https://www.padmagazine.co.uk/property/off-plan-walkthrough-films-none-of-100-developers-shows-one-for-every/",
+      "source": "PAD Magazine",
+      "headline": "Off-plan walkthrough films are patchy at best"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "The National Home Decarbonisation Group says the retrofit sector can build on 2026 with investment, collaboration and high-quality delivery. It was a parliamentary reception, so this is a wishlist, not a policy change.",
+      "url": "https://www.padmagazine.co.uk/property-renovation-refurbishment/retrofit-sector-looks-to-2027-after-nhdg-parliamentary-reception-at-house/",
+      "source": "PAD Magazine",
+      "headline": "Retrofit sector wants 2027 to be the year it delivers"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "The social and affordable scheme at Cornelscourt will have 344 apartments and seven houses, 169 of them cost rental. Irish, not UK, but a decent read on how cost rental gets financed.",
+      "url": "https://www.propertyweek.com/news/ardstone-forward-funds-tuaths-e157m-dublin-residential-scheme",
+      "source": "Property Week",
+      "headline": "Ardstone forward-funds a €157m Dublin scheme"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "The £21.8m scheme north of Marske Road will include affordable rent and Discount Market Sale homes. Small but solid, and a proper start on site.",
+      "url": "https://www.padmagazine.co.uk/planning-developments/work-starts-on-keepmoat-saltburn-development-of-93-new-homes-north-of/",
+      "source": "PAD Magazine",
+      "headline": "Keepmoat breaks ground on 93 homes in Saltburn"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Frasers Group is weighing a stock market listing or a private vehicle for its retail property, which could unlock around £10bn.",
+      "text": "Frasers Group is weighing a stock market listing or a private vehicle for its retail property, which could unlock around £10bn.",
+      "url": "https://www.propertyweek.com/news/frasers-eyes-spin-off-of-retail-property-arm-into-separate-business",
+      "source": "Property Week"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Camden's planning committee has OK'd MCR's plan to turn the BT Tower into a hotel-led destination, reckoning the public benefits outweigh the heritage harm.",
+      "text": "Camden's planning committee has OK'd MCR's plan to turn the BT Tower into a hotel-led destination, reckoning the public benefits outweigh the heritage harm.",
+      "url": "https://www.propertyweek.com/news/bt-tower-gets-go-ahead-for-hotel-overhaul",
+      "source": "Property Week"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Watling Real Estate is selling a 0.72-acre Derby site in Phoenix Street that already has consent for 202 homes. Ready-made pipeline for whoever buys it.",
+      "text": "Watling Real Estate is selling a 0.72-acre Derby site in Phoenix Street that already has consent for 202 homes. Ready-made pipeline for whoever buys it.",
+      "url": "https://www.padmagazine.co.uk/planning-developments/derby-riverside-site-with-consent-for-202-unit-residential-scheme-on-market-with-watling-real-estate/",
+      "source": "PAD Magazine"
+    }
+  ],
+  "problems": [],
+  "words": 632
+}
