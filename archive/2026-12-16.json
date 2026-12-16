@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-16",
+  "subject": "[Prop Digest] Landlord database goes live, and it's already a mess",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 42,
+  "test": false,
+  "opener": "Wednesday, and the landlord database has gone live with a legal challenge trailing behind it. Dexters also says it isn't for sale, which we'll believe when we see it. Coffee first, then the detail.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "The mandatory landlord database has launched, and Property Industry EYE reports it's going live amid a legal challenge and widespread confusion. Landlords face new registration fees, fines of up to £40,000 and potential rent repayment orders. **Why it matters:** if you manage lets, this is live compliance work now, not a future headache. Check which of your landlords are registered and what your role is before someone else's failure lands on your desk.",
+      "url": "https://propertyindustryeye.com/landlord-database-goes-live-amid-legal-challenge-and-widespread-confusion/",
+      "source": "Property Industry EYE",
+      "headline": "The landlord database is live, and nobody's quite sure what they're doing"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "RE:UK backs the register in principle but warns it adds a ‘significant regulatory cost on to a sector already struggling to deliver homes’. Build-to-rent is supposed to be fixing supply, so extra costs there are a fair thing to worry about.",
+      "url": "https://www.propertyweek.com/news/landlord-register-may-hit-btr-landlords-by-400k-a-year-reuk-warns",
+      "source": "Property Week",
+      "headline": "RE:UK says the landlord register will cost build-to-rent"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "RE:UK says abolishing marriage value will cut the fees councils make when leases are extended, leaving less to reinvest in council housing. Leasehold reform gets sold as a win for leaseholders, but someone always pays, and here it's councils and their tenants.",
+      "url": "https://www.propertyweek.com/news/councils-face-512m-cut-to-housing-budgets-over-leasehold-reforms-reuk-says",
+      "source": "Property Week",
+      "headline": "Councils could lose £512m over leasehold reform"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Stamp Duty receipts have hit a record even as sales dip. Savills’ Lucian Cook warns that the income is too useful to the Treasury for reform to be likely. **Why it matters:** the government is banking the tax while pushing for more transactions, and that tension isn't going away.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/stamp-duty-bills-hit-new-high-even-as-sales-dip/?utm_source=rss&utm_medium=rss&utm_campaign=stamp-duty-bills-hit-new-high-even-as-sales-dip",
+      "source": "The Negotiator",
+      "headline": "Stamp Duty bills hit a new high, so don't hold your breath for reform"
+    },
+    {
+      "section": "The numbers",
+      "text": "The National Housing Federation says social rent completions rose 40% year on year to 10,043 in the 12 months to June, with starts up 51%. Good news for supply, but the data is six months old, so treat it as a trend rather than a snapshot.",
+      "url": "https://www.propertyweek.com/news/housing-associations-ramp-up-delivery-as-social-starts-rise-51-nhf-finds",
+      "source": "Property Week",
+      "headline": "Social housing starts up 51%"
+    },
+    {
+      "section": "The numbers",
+      "text": "Cumberland Building Society’s first Holiday Let Index found 48% of surveyed owners report higher profits since Furnished Holiday Let tax advantages were abolished, with many raising nightly rates. It's a survey, not hard data, but it suggests the owners who stayed have pushed prices up.",
+      "url": "https://www.padmagazine.co.uk/property/nearly-half-of-holiday-let-owners-report-higher-profits-after-loss-of-fhl-tax-benefits/",
+      "source": "PAD Magazine",
+      "headline": "Holiday let owners say profits are up since the tax break went"
+    },
+    {
+      "section": "The numbers",
+      "text": "Property Industry EYE reports a forecast of a sharp fall in property sales in 2027, with mortgage lending shifting towards refinancing. That's a forecast, not a data release, so file it rather than panic.",
+      "url": "https://propertyindustryeye.com/housing-market-blow-as-property-sales-forecast-to-fall-sharply-in-2027/",
+      "source": "Property Industry EYE",
+      "headline": "Sales forecast to fall sharply in 2027"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "Dexters has dismissed a report that LRG is bidding £500m for it. The bid was already on the table, so the denial is the new bit. **Why it matters:** a rumour denial isn't a no, and agencies tend to say no comment right up until they say yes.",
+      "url": "https://thenegotiator.co.uk/news/agencies-people-news/dexters-dismisses-takeover-report-as-market-rumours/?utm_source=rss&utm_medium=rss&utm_campaign=dexters-dismisses-takeover-report-as-market-rumours",
+      "source": "The Negotiator",
+      "headline": "Dexters calls the LRG takeover report ‘market rumours’"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "Strutt & Parker has appointed its first lettings broker, Tabitha Jones, and says it wants to expand the internal broker model across London. Brokers in lettings are a bet that agents will pay for specialist staff. Watch whether the other big groups follow.",
+      "url": "https://thenegotiator.co.uk/news/agencies-people-news/big-national-agency-expands-broker-model-into-lettings/?utm_source=rss&utm_medium=rss&utm_campaign=big-national-agency-expands-broker-model-into-lettings",
+      "source": "The Negotiator",
+      "headline": "Strutt & Parker takes its broker model into lettings"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "A 140-year-old estate agency has acquired a rival, returning to a familiar part of the business. Light on detail, but it's another small deal in a consolidating market.",
+      "url": "https://propertyindustryeye.com/140-year-old-estate-agency-acquires-rival-in-latest-acquisition/",
+      "source": "Property Industry EYE",
+      "headline": "140-year-old agency buys a rival"
+    },
+    {
+      "section": "Who said what",
+      "text": "Ahead of this week’s Bank of England rate decision, Adam French has warned homeowners could face 6% mortgage rates next year. Read it as a warning rather than a dated forecast, but it's the sort of line that gets buyers moving.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/homeowners-set-to-face-6-mortgage-rates-next-year/?utm_source=rss&utm_medium=rss&utm_campaign=homeowners-set-to-face-6-mortgage-rates-next-year",
+      "source": "The Negotiator",
+      "headline": "Adam French warns of 6% mortgage rates in 2027"
+    },
+    {
+      "section": "Challengers",
+      "text": "BestAgent says it welcomes Trading Standards scrutiny and defends its regulatory status and copyright removal process. Propertymark says it's engaging with Trading Standards and exploring options to support affected agents. **Why it matters:** the fight has moved from the comments section to the enforcers.",
+      "url": "https://propertyindustryeye.com/bestagent-welcomes-trading-standards-scrutiny-as-dispute-with-estate-agents-deepens/",
+      "source": "Property Industry EYE",
+      "headline": "BestAgent welcomes Trading Standards scrutiny as Propertymark steps in"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Knight Dragon has secured £100m for 300 build-to-rent homes at Greenwich Peninsula, split between a 29-storey tower and a seven-storey podium. Big BTR financing is a sign lenders still want rented homes in London.",
+      "url": "https://www.propertyweek.com/news/knight-dragon-wins-100m-for-300-btr-homes-at-greenwich-peninsula",
+      "source": "Property Week",
+      "headline": "Knight Dragon raises £100m for Greenwich Peninsula rentals"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Zoopla has launched AI Smart Leads for agents, which is one more tool to sell you before you've finished your coffee.",
+      "text": "Zoopla has launched AI Smart Leads for agents, which is one more tool to sell you before you've finished your coffee.",
+      "url": "https://propertyindustryeye.com/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Homes England is reportedly drawing up contingency plans to bail out struggling housebuilders, amid fears of a 2008-style crisis.",
+      "text": "Homes England is reportedly drawing up contingency plans to bail out struggling housebuilders, amid fears of a 2008-style crisis.",
+      "url": "https://www.propertyweek.com/news/homes-england-says-contingency-plans-are-routine-amid-housebuilder-woes",
+      "source": "Property Week"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Cope&Co has appointed 28-year-old Annie Cope as CEO, succeeding her mother Susan Cope.",
+      "text": "Cope&Co has appointed 28-year-old Annie Cope as CEO, succeeding her mother Susan Cope.",
+      "url": "https://www.padmagazine.co.uk/property/annie-cope-succeeds-her-mother-as-ceo-of-derby-property-firm-copeco/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Veco Plus has integrated tenant referencing and AML checks into Home's property management platform.",
+      "text": "Veco Plus has integrated tenant referencing and AML checks into Home's property management platform.",
+      "url": "https://thenegotiator.co.uk/news/veco-plus-integrates-tenant-checks-through-home/?utm_source=rss&utm_medium=rss&utm_campaign=veco-plus-integrates-tenant-checks-through-home",
+      "source": "The Negotiator"
+    }
+  ],
+  "problems": [
+    "is 880 words; it must be 500 to 800",
+    "links to URLs that are not in ARTICLES (copy URLs exactly): https://propertyindustryeye.com/"
+  ],
+  "words": 880
+}
