@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-17",
+  "subject": "[Prop Digest] Rate day: finely balanced, apparently",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 48,
+  "test": false,
+  "opener": "Thursday, and the Bank of England decides on rates today with a rise on the cards. A soft inflation print has made the call less obvious. Coffee first, then the detail.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "The Bank of England announces its rate decision today. Property Industry EYE says the housing market is bracing for a rise to 4.25%, but a surprisingly static inflation figure has eased the pressure to hike. **Why it matters:** a rise would hit remortgagers and buyers' budgets straight away, while a hold would be a bit of relief for anyone who has been bracing for the worst.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/surprise-inflation-figure-puts-bank-interest-rate-call-in-balance/?utm_source=rss&utm_medium=rss&utm_campaign=surprise-inflation-figure-puts-bank-interest-rate-call-in-balance",
+      "source": "The Negotiator",
+      "headline": "Bank of England decides today, and a soft inflation print muddies the water"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "The FCA has confirmed six mortgage rule changes aimed at first-time buyers, older borrowers and the self-employed. **Our take:** 'widening access' means lenders get more room to say yes. Whether that means cheaper mortgages is a separate question.",
+      "url": "https://propertyindustryeye.com/fca-relaxes-mortgage-rules-in-bid-to-widen-access-to-home-ownership/",
+      "source": "Property Industry EYE",
+      "headline": "FCA loosens mortgage rules to let more people in"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Government plans to take over neglected rental properties have landlords up in arms, who see it as a blank cheque to seize private property. It builds on the compulsory purchase powers councils were given this week.",
+      "url": "https://propertyindustryeye.com/government-plans-to-seize-neglected-rental-properties-spark-backlash-from-landlords/",
+      "source": "Property Industry EYE",
+      "headline": "Landlords kick off over plans to seize neglected rentals"
+    },
+    {
+      "section": "The numbers",
+      "text": "The latest Land Registry House Price Index shows growth easing further, especially in London. LonRes's Nick Gregori says prime sellers are returning to the market but buyers aren't.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/house-price-growth-slows-again-ahead-of-interest-rate-decision/?utm_source=rss&utm_medium=rss&utm_campaign=house-price-growth-slows-again-ahead-of-interest-rate-decision",
+      "source": "The Negotiator",
+      "headline": "House price growth slows again, London leading the slide"
+    },
+    {
+      "section": "The numbers",
+      "text": "The London lettings market is cooling into the Christmas slowdown, with tenant demand down by almost 19%. Eight prospective tenants are still competing for each available rental, so the picture is mixed. **Why it matters:** landlords will feel the demand drop first.",
+      "url": "https://propertyindustryeye.com/london-rental-demand-slumps-as-lettings-market-heads-into-christmas-slowdown/",
+      "source": "Property Industry EYE",
+      "headline": "London rental demand drops almost 19%"
+    },
+    {
+      "section": "The numbers",
+      "text": "Nine in 10 mortgage lenders have raised their standard variable rates while fixed rates fall. Switching could save borrowers more than £2,600 a year, so anyone sat on an SVR should be looking.",
+      "url": "https://propertyindustryeye.com/nine-in-10-mortgage-lenders-hike-svrs-as-fixed-rates-fall/",
+      "source": "Property Industry EYE",
+      "headline": "Nine in 10 lenders hike SVRs as fixed rates fall"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "Rightmove has unveiled a £60m share buyback. AJ Bell's Russ Mould suggests it will leave more cash for the portal to invest. Buybacks signal confidence, but they also show a company with spare cash.",
+      "url": "https://thenegotiator.co.uk/news/marketing-news/rightmove-reveals-60-million-share-buyback-plan/?utm_source=rss&utm_medium=rss&utm_campaign=rightmove-reveals-60-million-share-buyback-plan",
+      "source": "The Negotiator",
+      "headline": "Rightmove announces £60m share buyback"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "Zoopla is making a play for the marketing budgets agents already spend. The summary is light on detail, but the message is clear: the portal wants a bigger slice of that money.",
+      "url": "https://propertyindustryeye.com/zoopla-takes-aim-at-agents-marketing-budgets/",
+      "source": "Property Industry EYE",
+      "headline": "Zoopla goes after agents' marketing budgets"
+    },
+    {
+      "section": "Who said what",
+      "text": "Colby Short says agents are sitting on a 'hidden pipeline' of instructions that could hit the market from the start of the new year. If he's right, the January bounce could be livelier than the mood suggests.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/estate-agents-sitting-on-hidden-pipeline-of-housing-stock/?utm_source=rss&utm_medium=rss&utm_campaign=estate-agents-sitting-on-hidden-pipeline-of-housing-stock",
+      "source": "The Negotiator",
+      "headline": "GetAgent's Colby Short expects a January listings boost"
+    },
+    {
+      "section": "Challengers",
+      "text": "Goodlord has launched tools to help agents and landlords handle registration and compliance under the mandatory rental property database. If the register is a headache, expect more tech firms to sell you the painkillers.",
+      "url": "https://propertyindustryeye.com/goodlord-launches-new-tools-to-help-agents-manage-landlord-registration/",
+      "source": "Property Industry EYE",
+      "headline": "Goodlord rolls out tools for landlord registration"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Glenigan says private housing starts fell 49% in the three months to November. That's the stalled market showing up in construction.",
+      "url": "https://www.propertyweek.com/news/housing-holds-back-industry-as-construction-starts-halve-glenigan-says",
+      "source": "Property Week",
+      "headline": "Private housing starts down 49% year on year"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Dwelly has signed its 15th acquisition of 2026, with the lettings spree continuing into the final deal of the year.",
+      "text": "Dwelly has signed its 15th acquisition of 2026, with the lettings spree continuing into the final deal of the year.",
+      "url": "https://propertyindustryeye.com/dwelly-seals-15th-acquisition-of-2026-as-lettings-expansion-gathers-pace/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Ninety-eight areas look set for house price falls in 2027, according to an early warning from Property Industry EYE.",
+      "text": "Ninety-eight areas look set for house price falls in 2027, according to an early warning from Property Industry EYE.",
+      "url": "https://propertyindustryeye.com/revealed-the-98-areas-where-house-prices-look-set-to-fall-in-2027/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Hawthorn Capital has bought block management and lettings firm Xenia Property Group, with 65 staff and more than 4,000 units.",
+      "text": "Hawthorn Capital has bought block management and lettings firm Xenia Property Group, with 65 staff and more than 4,000 units.",
+      "url": "https://www.padmagazine.co.uk/property/hawthorn-capital-acquires-block-management-and-lettings-firm-xenia-property-group/",
+      "source": "PAD Magazine"
+    }
+  ],
+  "problems": [],
+  "words": 663
+}
