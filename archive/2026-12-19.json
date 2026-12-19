@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-19",
+  "subject": "[Prop Digest] Manchester tower gets the green light after a rejection",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 17,
+  "test": false,
+  "opener": "Saturday, and the news pile is thin because it's the weekend and planning committees are hibernating. Still, there's a 723-home Manchester scheme back from the dead and a free property platform that wants your landlord clients. Coffee first.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Relentless, the development firm of former Manchester United footballer Gary Neville, has won approval for 723 build-to-rent homes in Manchester. The council had turned down the first version from Liquid Funding in January, so Relentless resubmitted in August and got a yes this time. **Why it matters:** a rejected scheme coming back approved shows how much planning outcomes can depend on who's holding the application and how it's been reworked. For anyone selling or letting, it's another large block of rental stock heading for the city centre, which keeps the rental pressure story alive.",
+      "url": "https://www.propertyweek.com/news/relentless-wins-planning-to-deliver-rejected-723-manchester-btr-towers",
+      "source": "Property Week",
+      "headline": "Gary Neville's Relentless gets the nod for a rejected 723-home Manchester BTR scheme"
+    },
+    {
+      "section": "Challengers",
+      "text": "Former freestyle football world champion Liv Cooke has launched Propla with Harry Hugo, a property management platform for UK landlords. It's free for anyone managing a single property. **Why it matters:** free at one property is the classic hook. The question is what it costs once a landlord adds a second flat, and whether agents start seeing it as a threat to their management fees.",
+      "url": "https://www.padmagazine.co.uk/property/liv-cooke-launches-propla-property-platform-free-for-landlords-managing/",
+      "source": "PAD Magazine",
+      "headline": "Liv Cooke launches Propla, free for landlords with one property"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "The commercial agency's 2025 loss came in at £41.5m, down from £101.9m in 2024, which it called a \"challenging\" year. Group revenue fell 4.9%, and the firm is talking about a \"rebuilding and growth period\". Not residential, but a useful read on how the big agency groups are holding up.",
+      "url": "https://www.propertyweek.com/news/avison-young-posts-41-5m-loss-as-it-eyes-rebuilding-and-growth-period",
+      "source": "Property Week",
+      "headline": "Avison Young's loss narrows but still hits £41.5m"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Administrators were called into The Collective Old Oak, the UK's first co-living scheme when it opened in 2016, after safety defects were found in the building. Watling is taking it on. Co-living is a niche corner of the market, but building safety problems at a flagship site are a warning for anyone buying into the sector.",
+      "url": "https://www.propertyweek.com/news/watling-takes-on-west-london-co-living-site-as-receivers-are-appointed",
+      "source": "Property Week",
+      "headline": "Watling takes on West London co-living site as receivers are appointed"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Glenbrook has submitted two planning applications: 301 homes in Manchester's Northern Quarter and 246 apartments in the Leeds Southbank regeneration area. That's a steady pipeline of city-centre apartments, which will keep the investor and rental crowd busy.",
+      "url": "https://www.propertyweek.com/news/glenbrook-submits-more-plans-for-hundreds-of-leeds-and-manchester-homes",
+      "source": "Property Week",
+      "headline": "Glenbrook files for 547 homes across Leeds and Manchester"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Apsley (Gartloch) and McColl Holdings have applied for planning permission for an 800-home neighbourhood at Gartloch Gardens in Glasgow. It's an early-stage application, so nothing is built yet, but it's a big chunk of new supply for the city.",
+      "url": "https://www.propertyweek.com/news/apsley-and-mccoll-holdings-submit-plans-for-800-glasgow-homes",
+      "source": "Property Week",
+      "headline": "Apsley and McColl submit plans for 800 Glasgow homes"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Landmark Properties has won gateway 2 approval for the 255-bed William Road purpose-built student accommodation scheme near UCL's Bloomsbury campus. Main contractor Elliot Group can now start work. Student housing is a different market from sales and lettings, but it competes for the same central London rental stock at the margins.",
+      "url": "https://www.propertyweek.com/news/landmark-properties-wins-gateway-2-approval-for-euston-pbsa-scheme",
+      "source": "Property Week",
+      "headline": "Landmark gets gateway 2 approval for 255-bed Euston student scheme"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Lovell's The Orchards in Wombourne opens with 121 homes and two show homes, from £305,000.",
+      "text": "Lovell's The Orchards in Wombourne opens with 121 homes and two show homes, from £305,000.",
+      "url": "https://www.padmagazine.co.uk/planning-developments/lovell-homes-wombourne-development-opens-with-121-homes-and-two-show-homes/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Barratt has opened the first homes at Tudor Place in Kirkby, part of an 800-home brownfield scheme in Merseyside.",
+      "text": "Barratt has opened the first homes at Tudor Place in Kirkby, part of an 800-home brownfield scheme in Merseyside.",
+      "url": "https://www.padmagazine.co.uk/planning-developments/first-homes-open-at-tudor-place-kirkby-barratt-s-800-home-brownfield/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Nicol & Co has been appointed by Spitfire Homes to market Little Impney, 127 new homes in the Impney Estate near Droitwich Spa.",
+      "text": "Nicol & Co has been appointed by Spitfire Homes to market Little Impney, 127 new homes in the Impney Estate near Droitwich Spa.",
+      "url": "https://www.padmagazine.co.uk/planning-developments/nicol-co-appointed-to-market-little-impney-development-on-the-impney/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "DataVita's Danny Quinn has asked the Scottish Greens to show the analysis behind their claim that planned data centres will add £300m to household power bills.",
+      "text": "DataVita's Danny Quinn has asked the Scottish Greens to show the analysis behind their claim that planned data centres will add £300m to household power bills.",
+      "url": "https://www.propertyweek.com/news/datavita-challenges-scottish-greens-to-prove-data-centres-will-cause-household-bill-surge",
+      "source": "Property Week"
+    }
+  ],
+  "problems": [],
+  "words": 683
+}
