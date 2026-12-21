@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-21",
+  "subject": "[Prop Digest] Holiday lets face an EPC rule with no grace period",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 16,
+  "test": false,
+  "opener": "Monday, and the weekend's Burnham fallout has gone quiet, so the news pile is mostly regulation and Christmas-week chatter. Coffee first.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Ministers have confirmed that Energy Performance Certificate rules will apply to holiday lets, and that Houses in Multiple Occupation won't get a grace period. Short-term landlords will need a rating like everyone else. **Why it matters:** if clients have holiday lets or HMOs below EPC C, this is a compliance job to start now. The summary is light on dates, so check the full announcement before quoting anything to a client.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/short-term-lets-to-require-epc-rating-government-reveals/?utm_source=rss&utm_medium=rss&utm_campaign=short-term-lets-to-require-epc-rating-government-reveals",
+      "source": "The Negotiator",
+      "headline": "Short-term lets will need an EPC rating, and HMOs get no grace period"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Tim Thomas of Propertymark supports the principle behind Awaab's Law for the private rented sector but warns that rushed rules would put unrealistic pressure on agents and landlords. **So what:** the industry isn't arguing against fixing damp and mould, it's arguing about timing.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/propertymark-backs-awaabs-law-for-prs-but-calls-for-phased-rollout/?utm_source=rss&utm_medium=rss&utm_campaign=propertymark-backs-awaabs-law-for-prs-but-calls-for-phased-rollout",
+      "source": "The Negotiator",
+      "headline": "Propertymark backs Awaab's Law for PRS, but wants a phased rollout"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Wales is cutting its letting threshold from 182 nights to 147 from April. Operators say the evidence behind the change is missing. **So what:** another part of the UK is tightening the screws on short lets.",
+      "url": "https://thenegotiator.co.uk/news/welsh-holiday-let-cut-doesnt-go-far-enough/?utm_source=rss&utm_medium=rss&utm_campaign=welsh-holiday-let-cut-doesnt-go-far-enough",
+      "source": "The Negotiator",
+      "headline": "Wales cuts its holiday let threshold, and operators say it doesn't go far enough"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "The Court of Appeal has ruled on whether rights to approve neighbouring developments under historic restrictive covenants pass to later owners. The summary doesn't give the detail, so read the full piece before advising on a covenant case.",
+      "url": "https://propertyindustryeye.com/court-of-appeal-ruling-clarifies-homeowners-rights-over-neighbouring-developments/",
+      "source": "Property Industry EYE",
+      "headline": "Court of Appeal clarifies neighbouring development rights under restrictive covenants"
+    },
+    {
+      "section": "The numbers",
+      "text": "Sale prices were closer to asking amounts in the third quarter, according to Marc von Grundherr of Benham and Reeves. **Why it matters:** a narrowing gap means sellers are accepting reality, which helps agents who've been telling vendors to price sensibly.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/property-sellers-get-closer-to-asking-prices/?utm_source=rss&utm_medium=rss&utm_campaign=property-sellers-get-closer-to-asking-prices",
+      "source": "The Negotiator",
+      "headline": "Sellers are getting closer to asking prices"
+    },
+    {
+      "section": "The numbers",
+      "text": "Reallymoving's Rob Houghton has published the key home moving figures for 2026 and says he's hopeful for a busy 2027. The cost of moving is also dropping.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/busiest-day-for-home-moves-revealed-as-cost-of-moving-drops/?utm_source=rss&utm_medium=rss&utm_campaign=busiest-day-for-home-moves-revealed-as-cost-of-moving-drops",
+      "source": "The Negotiator",
+      "headline": "Busiest day for home moves revealed, and moving is getting cheaper"
+    },
+    {
+      "section": "Portals and big agencies",
+      "text": "A £70m portfolio sale is in talks as Purplebricks looks to strengthen its finances in a tough market. **Why it matters:** a business under financial pressure selling assets tells you where the market really is. The article is short, so treat the detail as provisional.",
+      "url": "https://propertyindustryeye.com/purplebricks-investor-in-talks-over-70m-portfolio-sale/",
+      "source": "Property Industry EYE",
+      "headline": "Purplebricks investor in talks over £70m portfolio sale"
+    },
+    {
+      "section": "Who said what",
+      "text": "Allison Thompson, Chief Lettings Officer at Leaders, says more compliance requirements next year will push landlords towards agents for support. **My take:** she's probably right. Every new rule is a sales pitch for fully managed lettings.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/leaders-predicts-shift-to-fully-managed-lets-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=leaders-predicts-shift-to-fully-managed-lets-in-2027",
+      "source": "The Negotiator",
+      "headline": "Leaders predicts a shift to fully-managed lets in 2027"
+    },
+    {
+      "section": "Who said what",
+      "text": "Paul Smith of Spicerhaart warns agents to prepare for two more years of difficult trading as sales fall, costs rise and financial pressures intensify. **So what:** budget for the squeeze, not the bounce.",
+      "url": "https://propertyindustryeye.com/only-the-strong-will-survive-this-one-make-sure-its-you/",
+      "source": "Property Industry EYE",
+      "headline": "Spicerhaart's Paul Smith says two more hard years are coming"
+    },
+    {
+      "section": "Challengers",
+      "text": "iad UK has almost tripled its agent headcount and is targeting further growth in 2027. Expansion like this is how hybrid and network models keep taking share from the traditional branch.",
+      "url": "https://propertyindustryeye.com/iad-uk-almost-trebles-agent-numbers-as-expansion-gathers-pace/",
+      "source": "Property Industry EYE",
+      "headline": "iad UK almost trebles its agent numbers"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "HMRC says self-employed agents and landlords should prepare for the 31 January tax return deadline or risk penalties.",
+      "text": "HMRC says self-employed agents and landlords should prepare for the 31 January tax return deadline or risk penalties.",
+      "url": "https://propertyindustryeye.com/hmrc-issues-tax-deadline-reminder-as-self-employed-estate-agency-grows/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "The Open Property Data Association has welcomed PropSmarts and StreetSaint as members, bringing AI expertise to its open data push.",
+      "text": "The Open Property Data Association has welcomed PropSmarts and StreetSaint as members, bringing AI expertise to its open data push.",
+      "url": "https://www.padmagazine.co.uk/property/opda-welcomes-propsmarts-and-streetsaint-as-latest-members-of-property/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "More homeowners face mortgage repayments well into their seventies, with long-term mortgage sales soaring.",
+      "text": "More homeowners face mortgage repayments well into their seventies, with long-term mortgage sales soaring.",
+      "url": "https://propertyindustryeye.com/more-homeowners-face-mortgage-repayments-well-into-their-seventies/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "New Homes Quality Board has acquired the Consumer Code for New Homes.",
+      "text": "New Homes Quality Board has acquired the Consumer Code for New Homes.",
+      "url": "https://propertyindustryeye.com/new-homes-quality-board-acquires-consumer-code-for-new-homes/",
+      "source": "Property Industry EYE"
+    }
+  ],
+  "problems": [],
+  "words": 673
+}
