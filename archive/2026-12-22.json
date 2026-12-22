@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-22",
+  "subject": "[Prop Digest] The 2.5% deposit scheme opens its doors",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 27,
+  "test": false,
+  "opener": "Tuesday, and the Christmas-week pile is thin but the first-time buyer news is worth your coffee. Read it before the clients do.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Pre-registration for Your First Home opens ahead of February applications, Secretary of State Angela Rayner has confirmed. Property Industry EYE says registrations open tomorrow, and a number of first-time buyers have already expressed interest. **Why it matters:** buyers who sign up early will be asking you about it in January, so get your answer ready. The scheme has already been called 'inherently limited' in an earlier story, so expect the sceptics to be loud too.",
+      "url": "https://propertyindustryeye.com/governments-new-first-time-buyer-scheme-opens-for-registration-tomorrow/",
+      "source": "Property Industry EYE",
+      "headline": "First-time buyers can register for the 2.5% deposit scheme"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "The Prime Minister told ITN he wants to \"accelerate the pace of change\" towards 1.5 million homes. **Why it matters:** a target is only worth something if the money and planning follow, and this one is still a promise rather than a plan.",
+      "url": "https://thenegotiator.co.uk/news/land-new-homes/burnham-insists-housebuilding-target-still-alive/?utm_source=rss&utm_medium=rss&utm_campaign=burnham-insists-housebuilding-target-still-alive",
+      "source": "The Negotiator",
+      "headline": "Burnham says he'll 'keep alive' the 1.5 million homes target"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Assembly member Lord Bailey of Paddington says enforcement varies across London and more training and funding may be needed. **Why it matters:** new renters' rules are only as good as the councils chasing the breaches, and the postcode lottery is already visible.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/london-mayor-urged-to-help-boost-funding-to-enforce-renters-rights/?utm_source=rss&utm_medium=rss&utm_campaign=london-mayor-urged-to-help-boost-funding-to-enforce-renters-rights",
+      "source": "The Negotiator",
+      "headline": "London's Mayor urged to help fund renters' rights enforcement"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Scottish Land & Estates says a proposed rise in income tax on property income could deter farm diversification and put rural rented homes at risk. **Why it matters:** it's another tax hit on landlords, and rural rentals are the first thing to go when the sums stop working.",
+      "url": "https://www.padmagazine.co.uk/property/property-income-tax-rise-could-deter-scottish-farm-diversification-sle/",
+      "source": "PAD Magazine",
+      "headline": "Scottish landlords and farmers warn of property income tax rise"
+    },
+    {
+      "section": "The numbers",
+      "text": "TwentyCi's Susan Corless says Boxing Day has gone from an ordinary day for listings to the busiest of the year. **Why it matters:** if you're not ready to photograph and launch on the 26th, you're handing the best day of the year to whoever is.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/boxing-day-confirmed-as-busiest-days-for-property-listings/?utm_source=rss&utm_medium=rss&utm_campaign=boxing-day-confirmed-as-busiest-days-for-property-listings",
+      "source": "The Negotiator",
+      "headline": "Boxing Day is now the busiest day of the year for listings"
+    },
+    {
+      "section": "Who said what",
+      "text": "William Reeve of Goodlord suggests 2027 will be another busy year for estate and lettings agency acquisitions. **Why it matters:** if you run a small agency, expect the offers to keep coming, and the smart ones will decide early whether they're selling.",
+      "url": "https://thenegotiator.co.uk/news/agencies-people-news/agency-consolidation-isnt-over-yet-goodlord-boss/?utm_source=rss&utm_medium=rss&utm_campaign=agency-consolidation-isnt-over-yet-goodlord-boss",
+      "source": "The Negotiator",
+      "headline": "Goodlord's boss says agency consolidation isn't finished"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Abri, which will own and manage 70 affordable homes, and struggling housebuilder Vistry have won approval for the scheme. Vistry issued a profit warning last month. **Why it matters:** planning wins are nice, but a housebuilder in profit-warning territory is a reminder of how tight the sector is.",
+      "url": "https://www.propertyweek.com/news/vistry-and-abri-secure-approval-for-somerset-housing-plans",
+      "source": "Property Week",
+      "headline": "Vistry and Abri get consent for 140 Somerset homes"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Husband-and-wife franchisees have bought a second estate agency in under a year, and they want more.",
+      "text": "Husband-and-wife franchisees have bought a second estate agency in under a year, and they want more.",
+      "url": "https://propertyindustryeye.com/established-franchisees-acquire-second-estate-agency-in-less-than-a-year/",
+      "source": "Property Industry EYE"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Reapit research says agents want AI for admin, not for making decisions without a human signing off.",
+      "text": "Reapit research says agents want AI for admin, not for making decisions without a human signing off.",
+      "url": "https://www.padmagazine.co.uk/property/reapit-ai-research-finds-estate-agents-want-help-with-admin-not-decision/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Landlords are set to file tax returns over Christmas, according to FreeAgent's Emily Coltman.",
+      "text": "Landlords are set to file tax returns over Christmas, according to FreeAgent's Emily Coltman.",
+      "url": "https://thenegotiator.co.uk/news/products-services-news/landlords-set-to-file-tax-return-at-xmas/?utm_source=rss&utm_medium=rss&utm_campaign=landlords-set-to-file-tax-return-at-xmas",
+      "source": "The Negotiator"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "An estate agent has pleaded guilty to three breaches of sex offenders' register notification requirements.",
+      "text": "An estate agent has pleaded guilty to three breaches of sex offenders' register notification requirements.",
+      "url": "https://propertyindustryeye.com/estate-agent-admits-three-breaches-of-sex-offenders-register/",
+      "source": "Property Industry EYE"
+    }
+  ],
+  "problems": [],
+  "words": 585
+}
