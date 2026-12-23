@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-23",
+  "subject": "[Prop Digest] Sovereign money gets cold feet over new tax",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 17,
+  "test": false,
+  "opener": "Wednesday, and Christmas is so close you can smell the mince pies. The big story is a tax that's making some very large investors nervous, so keep your coffee close.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Sovereign wealth funds are reviewing their UK property investments after Chancellor John Healey introduced a new tax, according to the FT. The headline says it's deterring major funds, but the summary doesn't say which tax or how big the hit is, so read the full piece before you repeat any numbers. **Why it matters:** these are the deep-pocketed buyers who keep the big-ticket end of the market ticking over. If they step back, the impact lands on commercial and large residential deals first, and it's a warning to the Treasury that tax changes have consequences beyond the Westminster bubble.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/tax-hike-deters-major-funds-from-uk-property-investment/?utm_source=rss&utm_medium=rss&utm_campaign=tax-hike-deters-major-funds-from-uk-property-investment",
+      "source": "The Negotiator",
+      "headline": "Tax hike 'deters' major funds from UK property investment"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Some property owners in Scotland will get tax bills of more than 50%, which is more than they're taking in rent. Fears are growing that England could follow. **Why it matters:** if you've got a landlord client with a thin margin, this is the kind of story that makes them start asking about selling up. Watch for any English equivalent.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/landlords-face-tax-bill-higher-than-rental-income/?utm_source=rss&utm_medium=rss&utm_campaign=landlords-face-tax-bill-higher-than-rental-income",
+      "source": "The Negotiator",
+      "headline": "Landlords face tax bill higher than rental income"
+    },
+    {
+      "section": "Rules and politics",
+      "text": "Homes England has published how housebuilders can start the process to become participating developers and offer homes under the scheme. This is the paperwork stage, so expect the real action in the new year. **Why it matters:** if you sell new-build, you'll want to know early whether your developer clients are signing up.",
+      "url": "https://www.propertyweek.com/news/government-invites-interest-for-new-your-first-home-scheme",
+      "source": "Property Week",
+      "headline": "Government invites interest for Your First Home scheme"
+    },
+    {
+      "section": "The numbers",
+      "text": "The gap between northern and southern prices has narrowed to its lowest point in 15 years, according to Zoopla. Richard Donnell says: \"Falling prices across southern England are starting to ease the cost of buying and trading up.\" **Why it matters:** southern prices falling is good news for movers who've been priced out, but it's not a boom. Expect more chatter about affordability in the new year.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/north-south-price-gap-hits-15-year-low-zoopla-says/?utm_source=rss&utm_medium=rss&utm_campaign=north-south-price-gap-hits-15-year-low-zoopla-says",
+      "source": "The Negotiator",
+      "headline": "North-south house price gap hits 15-year low, Zoopla says"
+    },
+    {
+      "section": "Who said what",
+      "text": "Connells Group's Chris Rosindale says the new Your First Home scheme could create \"meaningful opportunities\" for buyers, and thousands have already registered with the group. Fair enough, but registering isn't buying, and the summary doesn't say how many have completed. **My take:** registrations are the easy bit. Ask how many of those get to a mortgage offer.",
+      "url": "https://thenegotiator.co.uk/news/agencies-people-news/thousands-have-already-registered-with-connells-group-for-your-first-home/?utm_source=rss&utm_medium=rss&utm_campaign=thousands-have-already-registered-with-connells-group-for-your-first-home",
+      "source": "The Negotiator",
+      "headline": "Connells says Your First Home could open doors"
+    },
+    {
+      "section": "Who said what",
+      "text": "Alec Haglund, of Positive Money, argues that rent controls would shield tenants from how much a landlord's debt affects them, and claims landlords don't need to raise rents to make a profit. Expect that to be hotly disputed by the landlord lobby. **Why it matters:** it's a view, not a settled fact, and it's the kind of argument that gets louder when the rules tighten.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/landlords-dont-need-to-raise-rents-for-profit-claim/?utm_source=rss&utm_medium=rss&utm_campaign=landlords-dont-need-to-raise-rents-for-profit-claim",
+      "source": "The Negotiator",
+      "headline": "Positive Money says rent controls would protect tenants"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "JLL reckons take-up will top 11.5m sq ft this year, with the West End on course for its strongest leasing year since 2017. Commercial, but it's a sign the wider London economy isn't as dead as the residential chat suggests.",
+      "url": "https://www.propertyweek.com/news/central-london-office-take-up-set-for-strongest-year-since-2019-jll-reports",
+      "source": "Property Week",
+      "headline": "Central London office take-up heads for its best year since 2019"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Experienced landlords are moving into blocks of flats, and Pegasus Insight says lenders should design products for different types of buy-to-let.",
+      "text": "Experienced landlords are moving into blocks of flats, and Pegasus Insight says lenders should design products for different types of buy-to-let.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/experienced-landlords-are-turning-to-blocks-of-flats-research/?utm_source=rss&utm_medium=rss&utm_campaign=experienced-landlords-are-turning-to-blocks-of-flats-research",
+      "source": "The Negotiator"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "RentGuarantor is sponsoring four middle-distance runners over four years. Nice gesture, nothing for your pipeline.",
+      "text": "RentGuarantor is sponsoring four middle-distance runners over four years. Nice gesture, nothing for your pipeline.",
+      "url": "https://thenegotiator.co.uk/charity/rentguarantor-gives-young-athletes-a-running-start/?utm_source=rss&utm_medium=rss&utm_campaign=rentguarantor-gives-young-athletes-a-running-start",
+      "source": "The Negotiator"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Court of Appeal has thrown out the second challenge to Wimbledon's expansion, clearing the way for 38 new courts and an 8,000-seat stadium.",
+      "text": "Court of Appeal has thrown out the second challenge to Wimbledon's expansion, clearing the way for 38 new courts and an 8,000-seat stadium.",
+      "url": "https://www.propertyweek.com/news/court-of-appeal-throws-out-wimbledon-expansion-plans-challenge",
+      "source": "Property Week"
+    }
+  ],
+  "problems": [],
+  "words": 672
+}
