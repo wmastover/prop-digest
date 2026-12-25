@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-25",
+  "subject": "[Prop Digest] Auctions quietly sold £926m. Merry Christmas.",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 10,
+  "test": false,
+  "opener": "Merry Christmas, and welcome to the quietest news day of the year. The feeds are mostly leftover filler, so there's one proper number and a handful of lifestyle pieces that are better read with a mince pie than a spreadsheet. Skim it, then go and enjoy the day.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Allsop says it sold 2,680 lots across its UK property auctions this year, up 16% on 2025. The residential department raised £564m and the commercial department £362m, both up on last year, which is where the £926m-plus headline total comes from. **Why it matters:** auctions are where motivated sellers and cash buyers tend to do business when the normal market stalls, so a bumper year suggests deals are still getting done. It's a measure of activity, though, not a verdict on where house prices are heading, and the article doesn't claim otherwise.",
+      "url": "https://www.propertyweek.com/news/allsop-raises-more-than-926m-across-uk-property-auctions-in-2026",
+      "source": "Property Week",
+      "headline": "Allsop says UK auctions raised more than £926m in 2026"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "Sixty councils are set to get payments of between £1m and £3m from the Derelict Buildings Fund, with the first money arriving from early next year. The cash is for turning vacant town-centre buildings into shared workspaces, cafés and community hubs. **Why it matters:** it isn't residential, but empty high streets have a habit of turning into housing problems later, so it's worth keeping on the radar.",
+      "url": "https://www.propertyweek.com/news/sixty-councils-set-for-125m-injection-to-tackle-empty-shops",
+      "source": "Property Week",
+      "headline": "£125m for empty town-centre buildings"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "**Top 10 recap:** Property Week's most-read stories of 2026 were dominated by development struggles, devolution moves and legal battles. A useful skim if you missed the year, and a fair summary of how rough it was for the industry.",
+      "text": "**Top 10 recap:** Property Week's most-read stories of 2026 were dominated by development struggles, devolution moves and legal battles. A useful skim if you missed the year, and a fair summary of how rough it was for the industry.",
+      "url": "https://www.propertyweek.com/news/property-weeks-top-10-most-read-stories-of-2026",
+      "source": "Property Week"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "**Bingo halls as investments:** PAD argues investors are eyeing closed bingo halls for redevelopment, thanks to their historic character and adaptable buildings. Expect a planning fight or two when those plans land.",
+      "text": "**Bingo halls as investments:** PAD argues investors are eyeing closed bingo halls for redevelopment, thanks to their historic character and adaptable buildings. Expect a planning fight or two when those plans land.",
+      "url": "https://www.padmagazine.co.uk/planning-developments-2/britains-bingo-halls-are-excellent-investment-properties/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "**Gardens vs dead space:** PAD cites 2026 homebuyer surveys saying 75% of people put garden space top of their list. Its warning is that badly laid-out extra ground can drag down investor margins, so the garden isn't automatically a profit.",
+      "text": "**Gardens vs dead space:** PAD cites 2026 homebuyer surveys saying 75% of people put garden space top of their list. Its warning is that badly laid-out extra ground can drag down investor margins, so the garden isn't automatically a profit.",
+      "url": "https://www.padmagazine.co.uk/property/modern-buyers-want-big-gardens-but-dead-space-remains-a-concern-for-investors/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "**Portugal's historic towns:** lifestyle content on why international buyers are moving to Portuguese towns. Nice reading with a mince pie, though there's nothing here for your pipeline.",
+      "text": "**Portugal's historic towns:** lifestyle content on why international buyers are moving to Portuguese towns. Nice reading with a mince pie, though there's nothing here for your pipeline.",
+      "url": "https://www.padmagazine.co.uk/property/why-more-international-buyers-are-choosing-to-live-in-portugals-historic-towns/",
+      "source": "PAD Magazine"
+    }
+  ],
+  "problems": [],
+  "words": 512
+}
