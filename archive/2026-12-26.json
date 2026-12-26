@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-26",
+  "subject": "[Prop Digest] Two halves, one crash warning",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 12,
+  "test": false,
+  "opener": "Boxing Day weekend, and the feeds are thin. There's one proper story, about London versus the north, and a pile of overseas lifestyle content that's better read with a mince pie than a spreadsheet. Read the big one, skim the rest, then get back to your turkey sandwiches. Nothing here is urgent, and that's fine for once.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "The Guardian reckons the 'tale of two halves' carries on into 2027, with prices in northern England and Scotland still forecast to rise. London and the south are the sore spot, and talk of a 'quiet property crash' in the capital is splitting opinion. The market started 2026 strongly but lost momentum once the Iran war pushed up inflation and interest rates. The Bank of England raised its base rate to 4% in November, and more rises are expected. **Why it matters:** if you're selling in the south, realistic pricing is the only sensible plan. Anyone buying with a mortgage in the new year should budget for higher payments, because the summary doesn't suggest they're about to fall.",
+      "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "source": "Guardian Property",
+      "headline": "North keeps rising, London gets a 'silent crash' warning"
+    },
+    {
+      "section": "Who said what",
+      "text": "Hamptons' Aneisha Beveridge suggests London may be attractive to homebuyers again because price growth there has slowed. The headline claims buyer moves into London have hit a 13-year high, but the summary doesn't give the underlying figures, so treat it as a sign of interest rather than proof of a turnaround. **My take:** if she's right, the south's slowdown is a buying opportunity for people with cash and patience, and a headache for sellers who priced for last year's market.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/buyers-moving-into-london-hit-13-year-high/?utm_source=rss&utm_medium=rss&utm_campaign=buyers-moving-into-london-hit-13-year-high",
+      "source": "The Negotiator",
+      "headline": "Hamptons says London may be back on buyers' lists"
+    },
+    {
+      "section": "Elsewhere",
+      "text": "PAD has published a batch of pieces on Portugal, Spain and Edinburgh, Manchester buying guides. The Portugal pieces cover rural life, nature-protected areas, the Algarve beyond the resorts, and whether a holiday let still makes sense in 2027. They're aimed at buyers rather than the trade, so they're useful for client chat, but there's no market data or deal news in them. Treat them as background, not pipeline.",
+      "url": "https://www.padmagazine.co.uk/property/is-buying-a-holiday-rental-property-in-portugal-still-a-good-investment-in-2027/",
+      "source": "PAD Magazine",
+      "headline": "PAD's overseas lifestyle run continues"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Edinburgh flats: PAD's buyer checklist compares period tenements with modern apartments. Handy if a client asks, otherwise nothing new.",
+      "text": "Edinburgh flats: PAD's buyer checklist compares period tenements with modern apartments. Handy if a client asks, otherwise nothing new.",
+      "url": "https://www.padmagazine.co.uk/residential-2/what-should-you-look-for-when-buying-a-flat-in-edinburgh-a-guide-for-uk-buyers/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Manchester family homes: PAD weighs up schools, green space and everyday convenience. Good for client conversations, not news.",
+      "text": "Manchester family homes: PAD weighs up schools, green space and everyday convenience. Good for client conversations, not news.",
+      "url": "https://www.padmagazine.co.uk/residential-2/buying-a-family-home-in-manchester-areas-schools-green-spaces-and-everyday-convenience/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Costa del Sol: PAD asks what everyday life is really like there. Lifestyle copy, but your overseas clients may be reading it.",
+      "text": "Costa del Sol: PAD asks what everyday life is really like there. Lifestyle copy, but your overseas clients may be reading it.",
+      "url": "https://www.padmagazine.co.uk/property/what-is-it-really-like-to-move-to-the-costa-del-sol-a-guide-to-everyday-life/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "Algarve beyond the resorts: PAD on why buyers are looking inland from the busy coast. A pleasant read, with no pipeline in it.",
+      "text": "Algarve beyond the resorts: PAD on why buyers are looking inland from the busy coast. A pleasant read, with no pipeline in it.",
+      "url": "https://www.padmagazine.co.uk/property/why-more-buyers-are-looking-beyond-the-busy-coastal-resorts-of-the-algarve/",
+      "source": "PAD Magazine"
+    }
+  ],
+  "problems": [],
+  "words": 527
+}
