@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-30",
+  "subject": "[Prop Digest] Quiet one: a sofa surfer and some sunshine",
+  "model": "anthropic/claude-haiku-5.5",
+  "gathered": 6,
+  "test": false,
+  "opener": "Wednesday, and the feeds have run dry. There's one human story worth your time and a pile of lifestyle copy that isn't. Read the first, skim the rest, and save your brain for the New Year, because today's feed doesn't have much else to offer.",
+  "stories": [
+    {
+      "section": "The big one",
+      "text": "Barry Gelling spent two years sofa surfing before charity Housing Matters helped him secure a home in Ramsey. He's now calling for action on housing, though the summary doesn't say what kind, so I won't guess. The piece is short, so read it for the human detail rather than the policy. **Why it matters:** this isn't a market move, but it's the reason the numbers matter. Behind every rent, transaction and stamp duty figure there are people with nowhere stable to sleep, and that's the group every housing policy claims to be for.",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "headline": "Two years on the sofas, then a home: a plea for housing action"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "PAD's overseas lifestyle run continues, this time asking whether Lagos, Portugal makes sense as a second home for buyers from the UK, USA and other parts of Europe. The piece sets out what overseas buyers should consider before buying. Useful if an overseas client asks, but there's no market news in it.",
+      "text": "PAD's overseas lifestyle run continues, this time asking whether Lagos, Portugal makes sense as a second home for buyers from the UK, USA and other parts of Europe. The piece sets out what overseas buyers should consider before buying. Useful if an overseas client asks, but there's no market news in it.",
+      "url": "https://www.padmagazine.co.uk/international-property/is-lagos-portugal-a-good-place-to-buy-a-second-home-what-overseas-buyers-should-consider/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "A practical guide to winter garage door checks, covering damp, grit, cold-stiffened rubber and worn parts that cause a door to stick. It's handy for a homeowner with a sticky door, but it's not property news and won't change anyone's pipeline.",
+      "text": "A practical guide to winter garage door checks, covering damp, grit, cold-stiffened rubber and worn parts that cause a door to stick. It's handy for a homeowner with a sticky door, but it's not property news and won't change anyone's pipeline.",
+      "url": "https://www.padmagazine.co.uk/property-renovation-refurbishment/the-winter-garage-door-checks-that-prevent-a-stuck-door/",
+      "source": "PAD Magazine"
+    },
+    {
+      "section": "Quick hits",
+      "headline": "The rest of PAD's feed is product and how-to copy on LED strip lighting, travertine in architecture and business communication. Nothing here is for your pipeline, so you can skip it without guilt and get on with your Wednesday.",
+      "text": "The rest of PAD's feed is product and how-to copy on LED strip lighting, travertine in architecture and business communication. Nothing here is for your pipeline, so you can skip it without guilt and get on with your Wednesday.",
+      "url": "https://www.padmagazine.co.uk/architecture-design-2/a-complete-guide-to-sourcing-led-strip-lights-for-commercial-projects/",
+      "source": "PAD Magazine"
+    }
+  ],
+  "problems": [
+    "is 433 words; it must be 500 to 800"
+  ],
+  "words": 433
+}
